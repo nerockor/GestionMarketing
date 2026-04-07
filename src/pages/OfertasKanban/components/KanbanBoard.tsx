@@ -1,19 +1,22 @@
 import { useEffect, useState } from 'react';
-import { supabase } from '../../../lib/supabase';
 import KanbanColumn from './KanbanColumn';
+import { insightsService } from '../../../lib/insightsService';
 
-const COLUMNS = [
-  { id: 'DRAFT', title: 'Borrador', color: 'bg-gray-100' },
-  { id: 'IN_REVIEW', title: 'Análisis (Finanzas)', color: 'bg-blue-100' },
-  { id: 'IN_PROGRESS', title: 'Contenido (Creativos)', color: 'bg-cyan-100' },
-  { id: 'READY_TO_DISTRIBUTE', title: 'Listo p/Distribuir', color: 'bg-amber-100' },
-  { id: 'DISTRIBUTION_PENDING', title: 'Distribuyendo', color: 'bg-indigo-100' },
-  { id: 'DISTRIBUTED', title: 'Monitoreo en Vivo', color: 'bg-emerald-100' }
-];
+interface KanbanBoardProps {
+  activeFilter: string | null;
+  categoryFilter: string | null;
+  alertTypeFilter: string | null;
+  onCardSelect?: (oferta: any) => void;
+  selectedOfferId?: string | null;
+}
 
-const ACCORDION_COLS = ['IN_PROGRESS', 'READY_TO_DISTRIBUTE', 'DISTRIBUTION_PENDING', 'DISTRIBUTED'];
-
-export default function KanbanBoard() {
+export default function KanbanBoard({ 
+  activeFilter, 
+  categoryFilter,
+  alertTypeFilter,
+  onCardSelect, 
+  selectedOfferId 
+}: KanbanBoardProps) {
   const [ofertas, setOfertas] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
   const [errorStatus, setErrorStatus] = useState<string | null>(null);
@@ -21,27 +24,122 @@ export default function KanbanBoard() {
 
   useEffect(() => {
     fetchOfertas();
-  }, []);
+  }, [activeFilter, categoryFilter, alertTypeFilter]);
 
   const fetchOfertas = async () => {
+    setLoading(true);
     try {
-      const { data, error } = await supabase
-        .from('ofertas')
-        .select('*');
+      const allInsights = insightsService.getAllInsights();
+      const allOffers = (await import('../../../lib/mockInsightsData')).MOCK_OFFERS.getAll();
+      
+      // Enriquecer todas las ofertas con datos del producto
+      let processedOffers = allOffers.map(o => {
+        const insight = allInsights.find(i => i.id === o.producto_id);
+        return {
+          ...o,
+          producto: insight ? { nombre: insight.nombre, laboratorio: insight.laboratorio } : { nombre: 'Producto', laboratorio: '—' },
+          insight: insight || null,
+          familia: insight?.familia || 'Sin Categoría'
+        };
+      });
 
-      if (error) {
-        console.error('Error fetching ofertas:', error);
-        setErrorStatus(`No se pudieron cargar las ofertas. Verifica que la tabla 'ofertas' exista.`);
-        return;
+      // Aplicar Filtros de Smart Insights (Tipo de Oferta)
+      if (activeFilter) {
+        processedOffers = processedOffers.filter(o => {
+          switch (activeFilter) {
+            case 'TRANSFER': return o.tipo_oferta === 'TRANSFER';
+            case 'VERDE': return o.tipo_oferta === 'VERDE';
+            case 'AZUL': return o.tipo_oferta === 'AZUL';
+            case 'REPO': return o.tipo_oferta === 'REPO';
+            case 'ACUMULAR': return o.tipo_oferta === 'ACUMULAR';
+            case 'SOBRE_STOCK': return o.insight?.es_sobre_stock;
+            case 'VENCIMIENTO': return o.insight?.es_corto_vencimiento;
+            default: return true;
+          }
+        });
       }
-      setOfertas(data || []);
+
+      // Aplicar Filtro de Categoría (Vademecum)
+      if (categoryFilter) {
+        processedOffers = processedOffers.filter(o => o.familia === categoryFilter);
+      }
+
+      // Aplicar Filtro de Tipo de Alerta (Estado Inventario)
+      if (alertTypeFilter) {
+        processedOffers = processedOffers.filter(o => {
+          if (!o.insight) return false;
+          switch (alertTypeFilter) {
+            case 'SOBRE_STOCK': return o.insight.es_sobre_stock;
+            case 'FALTANTE': return o.insight.es_faltante;
+            case 'VENCIMIENTO': return o.insight.es_corto_vencimiento;
+            default: return true;
+          }
+        });
+      }
+
+      // ─── Asignar columna basada en el tipo de oferta ───
+      const enrichedOffers = processedOffers.map(o => {
+        let columna = 'PROMO_CATEGORIA'; // default: va a la última columna
+
+        switch (o.tipo_oferta) {
+          case 'TRANSFER':
+            columna = 'TRANSFER';
+            break;
+          case 'VERDE':
+            columna = 'VERDE';
+            break;
+          case 'REPO':
+            columna = 'REPO';
+            break;
+          case 'ACUMULAR':
+            columna = 'ACUMULAR';
+            break;
+          case 'AZUL':
+          default:
+            columna = 'PROMO_CATEGORIA';
+            break;
+        }
+
+        return { ...o, columna_estrategica: columna };
+      });
+
+      setOfertas(enrichedOffers);
+      setErrorStatus(null);
     } catch (err) {
-      console.error('Error fetching ofertas:', err);
-      setErrorStatus('Error inesperado al cargar el tablero.');
+      console.error('Error fetching/filtering ofertas:', err);
+      setErrorStatus('Error al procesar los datos de la base local.');
     } finally {
       setLoading(false);
     }
   };
+
+  // Columnas organizadas por tipo de oferta
+  const COLUMNS = [
+    { id: 'OPORTUNIDADES', title: '🎯 Oportunidades', color: 'bg-gradient-to-b from-green-50 to-emerald-50' },
+    { id: 'TRANSFER', title: '📦 Transfer', color: 'bg-gradient-to-b from-slate-50 to-gray-100' },
+    { id: 'VERDE', title: '🟢 Oferta Verde', color: 'bg-gradient-to-b from-emerald-50 to-green-100' },
+    { id: 'REPO', title: '🟣 Repo', color: 'bg-gradient-to-b from-purple-50 to-violet-100' },
+    { id: 'ACUMULAR', title: '🟠 Acumular', color: 'bg-gradient-to-b from-orange-50 to-amber-100' },
+    { id: 'PROMO_CATEGORIA', title: '🏷️ Promo x Categoría', color: 'bg-gradient-to-b from-blue-50 to-indigo-100' },
+  ];
+
+  const ACCORDION_COLS = ['REPO', 'ACUMULAR', 'PROMO_CATEGORIA'];
+
+  // Generar cards de oportunidades (4 condiciones) automáticamente
+  const oportunidadesCards = insightsService.getOportunidades().map(op => ({
+    id: `oportunidad_${op.producto.id}`,
+    producto_id: op.producto.id,
+    tipo_oferta: 'OPORTUNIDAD' as any,
+    nombre_promo: `${op.feriado.icono} ${op.feriado.nombre} + Transfer`,
+    descuento: 0,
+    estado: 'OPORTUNIDAD',
+    esta_activa: false,
+    producto: { nombre: op.producto.nombre, laboratorio: op.producto.laboratorio },
+    insight: op.producto,
+    familia: op.producto.familia,
+    columna_estrategica: 'OPORTUNIDADES',
+    _oportunidad: op,
+  }));
 
   if (loading) {
     return (
@@ -65,14 +163,21 @@ export default function KanbanBoard() {
     );
   }
 
+  // Combinar ofertas reales con oportunidades sugeridas
+  const allCards = [...oportunidadesCards, ...ofertas];
+
+  // Para la columna "Promo x Categoría", agrupar por familia
+  const promoCategoriaCards = allCards.filter(o => o.columna_estrategica === 'PROMO_CATEGORIA');
+  const categorias = [...new Set(promoCategoriaCards.map(o => o.familia))].sort();
+
   return (
-    <div className="flex gap-2 w-full custom-scrollbar pb-4 h-[calc(100vh-320px)] min-h-[500px]">
+    <div className="flex gap-2 w-full custom-scrollbar pb-4 h-[calc(100vh-420px)] min-h-[400px]">
       {COLUMNS.map((col) => {
-        const columnOffers = ofertas.filter((o) => o.estado === col.id);
+        const columnOffers = allCards.filter((o) => o.columna_estrategica === col.id);
         const isAccordion = ACCORDION_COLS.includes(col.id);
         const isActive = activeColumnId === col.id;
         
-        let flexClass = 'w-44 shrink-0';
+        let flexClass = 'w-52 shrink-0';
         let viewMode: 'standard' | 'compact' | 'expanded' = 'standard';
 
         if (isAccordion) {
@@ -89,6 +194,9 @@ export default function KanbanBoard() {
             }
           }
         }
+
+        // La columna Promo x Categoría muestra sub-headers por categoría
+        const categoryGroups = col.id === 'PROMO_CATEGORIA' ? categorias : undefined;
         
         return (
           <KanbanColumn
@@ -104,9 +212,13 @@ export default function KanbanBoard() {
                 setActiveColumnId(isActive ? null : col.id);
               }
             }}
+            onCardSelect={onCardSelect}
+            selectedOfferId={selectedOfferId}
+            categoryGroups={categoryGroups}
           />
         );
       })}
     </div>
   );
 }
+

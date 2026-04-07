@@ -1,86 +1,419 @@
-Precio,Producto,Laboratorio,Categoria,Especie,Composicion,Promocion,Unidades M√≠nimas,Obsequio,Enlace a la compra,Producto Relacionados
-"$20000,PAUL LEPTO X DOSIS,Paul,""Biologicos, Vacuna"",Perro,Biologicos,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270178,"
-$30000,simparica perros de 10 a 25 kg fluralaner ,Zoetis,antiparasitario con fluralaner,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270178,
-$  39.270,90,BRAVECTO  2 A 4.5 KG. (112.5 MG),Msd,antiparasitario con fluralaner,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270179,
-$  41.522,90,BRAVECTO  4.5 A 10 KG. (250 MG),Msd,antiparasitario con fluralaner,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270180,
-$  58.413,40,BRAVECTO 10 A 20 KG. (500 MG),Msd,antiparasitario con fluralaner,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270181,
-$  63.903,00,BRAVECTO 20 A 40 KG. (1000 MG),Msd,antiparasitario con fluralaner,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270182,
-$  69.533,10,BRAVECTO 40 A 56 KG. (1400 MG),Msd,antiparasitario con fluralaner,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270183,
-$  40.445,60,BRAVECTO GATO SPOTON  CHICO 1.2 A 2.8 KG,Msd,antiparasitario con fluralaner,Gato,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270184,
-$  42.768,30,BRAVECTO GATO SPOTON  MED. 2.8 A 6.25 KG,Msd,antiparasitario con fluralaner,Gato,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270185,
-$  60.165,80,BRAVECTO GATO SPOTON GDE. 6.25 A 12.5 KG,Msd,antiparasitario con fluralaner,Gato,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270186,
-$  13.064,90,SIMPARICA  5 MG 1.3 A 2.5 KG,zoetis,Antiparasitario Sarolaner,Perro,Sarolaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270178,
-$  14.131,40,SIMPARICA  10 MG 2.5 A 5 KG,zoetis,Antiparasitario Sarolaner,Perro,Sarolaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270178,
-$  14.398,00,SIMPARICA  20 MG 5 A 10 KG.,zoetis,Antiparasitario Sarolaner,Perro,Sarolaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270179,
-$  18.664,90,SIMPARICA  40 MG 10 A 20 KG.,zoetis,Antiparasitario Sarolaner,Perro,Sarolaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270180,
-$  21.863,70,SIMPARICA  80 MG 20 A 40 KG.,zoetis,Antiparasitario Sarolaner,Perro,Sarolaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270181,
-$  26.070,50,SIMPARICA 120 MG 40 A 60 KG.,zoetis,Antiparasitario Sarolaner,Perro,Sarolaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270182,
-"$  13.743,50,SIMPARICA TRIO H02.5 DORADO,zoetis,Antiparasitario Sarolaner Moxidectina Pirantel,Perro,""Sarolaner, Moxidectina, Pirantel"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270183,"
-"$  14.595,10,SIMPARICA TRIO H05 PURPURA,zoetis,Antiparasitario Sarolaner Moxidectina Pirantel,Perro,""Sarolaner, Moxidectina, Pirantel"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270184,"
-"$  15.421,30,SIMPARICA TRIO H10 CARAMELO,zoetis,Antiparasitario Sarolaner Moxidectina Pirantel,Perro,""Sarolaner, Moxidectina, Pirantel"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270185,"
-"$  18.741,10,SIMPARICA TRIO H20 AZUL,zoetis,Antiparasitario Sarolaner Moxidectina Pirantel,Perro,""Sarolaner, Moxidectina, Pirantel"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270186,"
-"$  22.372,00,SIMPARICA TRIO H40 VERDE,zoetis,Antiparasitario Sarolaner Moxidectina Pirantel,Perro,""Sarolaner, Moxidectina, Pirantel"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270178,"
-"$  27.923,30,SIMPARICA TRIO H60 MARRON,zoetis,Antiparasitario Sarolaner Moxidectina Pirantel,Perro,""Sarolaner, Moxidectina, Pirantel"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270178,"
-"$  29.042,50,POWER  GOLD DE 02 A 4.5 KG 12SEM,BROUWER,""Antiparasitario Externo Fluralaner 13,64 % p/p"",Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270179,"
-"$  30.616,80,POWER  GOLD DE 04 A 10 KG 12SEM,BROUWER,""Antiparasitario Externo Fluralaner 13,64 % p/p"",Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270180,"
-"$  42.885,30,POWER  GOLD DE 10 A 20 KG 12SEM,BROUWER,""Antiparasitario Externo Fluralaner 13,64 % p/p"",Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270181,"
-"$  48.929,00,POWER  GOLD DE 20 A 40 KG 12SEM,BROUWER,""Antiparasitario Externo Fluralaner 13,64 % p/p"",Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270182,"
-"$  59.372,40,POWER  GOLD DE 40 A 56 KG 12SEM,BROUWER,""Antiparasitario Externo Fluralaner 13,64 % p/p"",Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270183,"
-$  15.225,00,POWER 1 MES GOLD DE 02 A 4.5 KG,BROUWER,Antiparasitario Fluralaner 45 mg,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270184,
-$  16.170,00,POWER 1 MES GOLD DE 04 A 10 KG,BROUWER,Antiparasitario Fluralaner 100 mg,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270185,
-$  20.685,00,POWER 1 MES GOLD DE 10 A 20 KG,BROUWER,Antiparasitario Fluralaner 200 mg,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270186,
-$  23.835,00,POWER 1 MES GOLD DE 20 A 40 KG,BROUWER,Antiparasitario Fluralaner 400 mg,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,cuaderno,Comprando 30 unidades te llevas una libreta DFV,
-$  27.300,00,POWER 1 MES GOLD DE 40 A 56 KG,BROUWER,Antiparasitario Fluralaner 560 mg,Perro,Fluralaner,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270178,
-$  10.298,90,POWER COMP. GATO/PERRO  2.5 A 5 KG X 1C,BROUWER,Antiparasitario,Ambos,Spinosad,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270179,
-$  11.493,50,POWER COMP. GATO/PERRO  5 A 10 KG X 1C,BROUWER,Antiparasitario,Ambos,Spinosad,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270180,
-$  12.736,20,POWER COMP. GATO/PERRO 10 A 20 KG X 1C,BROUWER,Antiparasitario,Ambos,Spinosad,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270181,
-"$  15.949,40,POWER COMPRIMIDO 20 A 30 KG X 1 C 2100MG,BROUWER,""Antiparasitario, Spinosad."",Perro,Spinosad,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270182,"
-"$  18.717,50,POWER COMPRIMIDO 30 A 40 KG X 1 C 2800MG,BROUWER,""Antiparasitario, Fipronil"",Perro,Fipronil,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270183,"
-"$  27.931,30,POWER F SPRAY X 100 ML.,BROUWER,""Antiparasitario, Fipronil"",Perro,Fipronil,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270184,"
-"$  40.888,60,POWER F SPRAY X 250 ML.,BROUWER,""Antiparasitario, Imidacloprid 8 %"",Perro,Imidacloprid,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270185,"
-"$  4.458,39,POWER GATO H/4 KG,BROUWER,""Antiparasitario, Imidacloprid 8 %"",Gato,Imidacloprid,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270186,"
-"$  4.918,43,POWER GATO H/8 KG.,BROUWER,""Antiparasitario, Imidacloprid 10 g., Metopreno 4,8 g."",Gato,""Imidacloprid, Metopreno"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270179,"
-"$  5.195,63,POWER MET GATO H/4 KG,BROUWER,""Antiparasitario, Imidacloprid 10 g., Metopreno 4,8 g."",Gato,""Imidacloprid, Metopreno"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270180,"
-"$  5.735,62,POWER MET GATO H/8 KG,BROUWER,""Antiparasitario, Imidacloprid 0,5 g. Permetrina 2 g."",Gato,""Imidacloprid, Permetrina"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270181,"
-"$  5.330,18,POWER ULTRA DE 02 A 04 KG. X 0.7 ML.,BROUWER,""Antiparasitario, Imidacloprid 5,1g. Permetrina 40g. But√≥xido de piper."",Perro,""Imidacloprid, Permetrina, Butoxido de piper"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270182,"
-"$  5.793,07,POWER ULTRA DE 04 A 10 KG. X 1.75 ML,BROUWER,""Antiparasitario, Imidacloprid 5,1g. Permetrina 40g. But√≥xido de piper."",Perro,""Imidacloprid, Permetrina, Butoxido de piper"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270183,"
-"$  6.496,89,POWER ULTRA DE 11 A 20 KG. X 3.75 ML.,BROUWER,""Antiparasitario, Imidacloprid 5,1g. Permetrina 40g. But√≥xido de piper."",Perro,""Imidacloprid, Permetrina, Butoxido de piper"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270184,"
-"$  8.770,81,POWER ULTRA DE 21 A 40 KG. X 7 ML.,BROUWER,""Antiparasitario, Imidacloprid 5,1g. Permetrina 40g. But√≥xido de piper."",Perro,""Imidacloprid, Permetrina, Butoxido de piper"",Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270185,"
-$  11.008,50,POWER ULTRA DE 41 A 60 KG. X 10.5 ML,BROUWER,Acepromacina maleato 1 %,Perro,Acepromacina Meleato,Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270186,
-$  11.948,90,MELTRA ENDECTOCIDA 1% X 50 ML.,BROUWER,Antiparasitario externo e interno.,Perro,Endectocida,llevat√© comprando 700 unidades una gisfcard,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270187,
-$  69.493,20,MELTRA ENDECTOCIDA 3.15 X 500 ML,BROUWER,Antiparasitario externo e interno.,Perro,Endectocida,llevat√© comprando 700 unidades una gisfcard,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270188,
-$  42.104,30,MELTRA ENDECTOCIDA X 500 CC.,BROUWER,Antiparasitario externo e interno.,Perro,Endectocida,llevat√© comprando 700 unidades una gisfcard,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270189,
-"$  4.517,28,MELTRA GOLD 20 KG X 2 COMP (1 C/10 KG),BROUWER,""Antiparasitario interno para el control de nematodos intestinales, tenias y giardias."",Perro,Ivemectina,llevat√© comprando 700 unidades una gisfcard,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270190,"
-"$  7.383,84,MELTRA GOLD 60 KG X 3 COMP (1 C/20 KG),BROUWER,""Antiparasitario interno para el control de nematodos intestinales, tenias y giardias."",Perro,Ivemectina,llevat√© comprando 700 unidades una gisfcard,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270191,"
-$  6.981,31,MELTRA SPOT ON FELINOS DE 2 A 4 KG.,BROUWER,Antiparasitario interno felinos.,Gato,Ivemectina,llevat√© comprando 700 unidades una gisfcard,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270192,
-"$  7.771,59,MELTRA SPOT ON FELINOS DE 4 A 8 KG.,BROUWER,Antiparasitario interno felinos.,Gato,""Oxbendazol, Praziquantel"",llevat√© comprando 700 unidades una gisfcard,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270193,"
-"$  7.342,62,MELTRA SUSPENSION X 15 ML,BROUWER,Antiparasitario interno,Gato,""Afoxolaner, Milbemicina, Oxima"",llevat√© comprando 700 unidades una gisfcard,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270194,"
-"$  14.007,00,NEXGARD COMBO GATO 0.8-2.5 KG S,boehringer ingelheim, Antiparasitario Externo,Gato,""Afoxolaner, Milbemicina, Oxima"",Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270187,"
-"$  15.741,00,NEXGARD COMBO GATO 2.6-7.5 KG L,boehringer ingelheim, Antiparasitario Externo,Gato,""Afoxolaner, Milbemicina, Oxima"",Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270188,"
-$  13.675,00,NEXGARD H04 KG X 1 S (O.5G),boehringer ingelheim, Antiparasitario Externo,Perro,Afoxolaner,Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270189,
-$  14.962,00,NEXGARD H10 KG X 1 M (1.25G),boehringer ingelheim, Antiparasitario Externo,Perro,Afoxolaner,Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270190,
-$  19.572,00,NEXGARD H25 KG X 1 L (3G),boehringer ingelheim, Antiparasitario Externo,Perro,Afoxolaner,Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270191,
-$  23.137,00,NEXGARD H50 KG X 1 XL (6G),boehringer ingelheim, Antiparasitario Externo,Perro,Afoxolaner,Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270192,
-"$  15.800,00,""NEXGARD SPECTRA NEXGARD H03,5 KG.(XS)"",boehringer ingelheim,"" Antiparasitario, Interno, Externo"",Perro,""Afoxolaner, Milbemicina oxima"",Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270193,"
-"$  16.904,00,""NEXGARD SPECTRA NEXGARD H07,5 KG.(S)"",boehringer ingelheim,"" Antiparasitario, Interno, Externo"",Perro,""Afoxolaner, Milbemicina oxima"",Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270194,"
-"$  18.716,00,NEXGARD SPECTRA NEXGARD H15 KG.(M),boehringer ingelheim,"" Antiparasitario, Interno, Externo"",Perro,""Afoxolaner, Milbemicina oxima"",Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270195,"
-"$  24.542,00,NEXGARD SPECTRA NEXGARD H30 KG.(L),boehringer ingelheim,"" Antiparasitario, Interno, Externo"",Perro,""Afoxolaner, Milbemicina oxima"",Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270196,"
-"$  29.241,00,NEXGARD SPECTRA NEXGARD H60 KG.(XL),boehringer ingelheim,"" Antiparasitario, Interno, Externo"",Perro,""Afoxolaner, Milbemicina oxima"",Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270197,"
-$  5.417,00,FRONTLINE PLUS  GATO X 1 P.,boehringer ingelheim,Antiparasitario externo.,Gato,Fipronil 5 mg/kg. Metopreno 6 mg/kg.,Promo Especial Por Transfer ,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270198,
-"$  6.262,00,FRONTLINE PLUS  CHICO X 1 P.,boehringer ingelheim,Antiparasitario externo.,Gato,""Fipronil 6,7 mg/kg. Metopreno 6 mg/kg."",Promo Especial Por Transfer ,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270199,"
-"$  6.762,00,FRONTLINE PLUS  MED. X 1 P.,boehringer ingelheim,Antiparasitario externo.,Gato,""Fipronil 6,7 mg/kg. Metopreno 6 mg/kg."",Promo Especial Por Transfer ,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270200,"
-"$  9.133,00,FRONTLINE PLUS GRANDE X 1 P.,boehringer ingelheim,Antiparasitario externo.,Gato,""Fipronil 6,7 mg/kg. Metopreno 6 mg/kg."",Promo Especial Por Transfer ,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270201,"
-"$  11.905,00,FRONTLINE PLUS XL X 1 P.,boehringer ingelheim,Antiparasitario externo.,Gato,""Fipronil 6,7 mg/kg. Metopreno 6 mg/kg."",Promo Especial Por Transfer ,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270202,"
-$  3.886,00,FRONTLINE SPOT ON  GATO X 1 P.,boehringer ingelheim,Antiparasitario externo.,Gato,Fipronil 10 %.,Promo Especial Por Transfer ,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270203,
-$  4.251,00,FRONTLINE SPOT ON  CH X 1 P.,boehringer ingelheim,Antiparasitario externo.,Gato,Fipronil 10 %.,Promo Especial Por Transfer ,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270204,
-$  4.620,00,FRONTLINE SPOT ON  MED X 1 P.,boehringer ingelheim,Antiparasitario externo.,Gato,Fipronil 10 %.,Promo Especial Por Transfer ,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270205,
-$  5.966,00,FRONTLINE SPOT ON GDE X 1 P.,boehringer ingelheim,Antiparasitario externo.,Gato,Fipronil 10 %.,Promo Especial Por Transfer ,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270206,
-"$  12.786,00,FRONTLINE SPRAY X 100 ML,boehringer ingelheim,Antiparasitario externo.,Ambos,""Fipronil 0,25 g."",Promo Especial Por Transfer ,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270207,"
-"$ 19.518,00,FRONTLINE SPRAY X 250 ML,boehringer ingelheim,Antiparasitario externo.,Ambos,""Fipronil 0,25 g."",Promo Especial Por Transfer ,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270208,"
-"$  9.628,67,Felocell  3  cada DOSIS,Zoetis,""Vacunas , Biologicos, triple felina. "",Gato,""Vacuna, biologicos"",Promo Especial Por Transfer ,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270209,"
-"$  7.773,71,Vanguard PLUS 5  X DOSIS,Zoetis,""Vacuna, Virus de distemper, adenovirus, parainfluenza y parvo caninos."",Perro,""Vacuna, biologicos"",Promo Especial Por Transfer ,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270210,"
-"$  9.661,71,Vanguard PLUS 5CV X DOSIS,Zoetis,""Vacuna, Virus de distemper, adenovirus, parainfluenza, parvo y corona caninos."",Perro,""Vacuna, biologicos"",Promo Especial Por Transfer ,30,M√°xima Bonificaci√≥n,https://clientes.dfvsrl.com.ar/producto-detail/270211,"
-"$  10.067,40, Vanguard PLUS 5L4 X DOSIS,Zoetis,""Vacuna, Virus de distemper, adenovirus, parainfluenza, parvo y leptospira caninos (4 serovares)."",Perro,""Vacuna, biologicos"",Promo Especial Por Transfer ,30,cuaderno,https://clientes.dfvsrl.com.ar/producto-detail/270212,"
-"$  11.204,70,Vanguard PLUS 5L4CV X DOSIS,Zoetis,""Vacuna, Virus de distemper, adenovirus, parainfluenza, parvo, corona y leptospira caninos (4 serovares)."",Perro,""Vacuna, biologicos"",Promo Especial Por Transfer ,30,Una Cerveza,https://clientes.dfvsrl.com.ar/producto-detail/270213,"
-"$  2.094,16,Vanguard PLUS CPV X DOSIS,Zoetis,""Vacuna, Virus de parvo canino."",Perro,""Vacuna, biologicos"",Promo Especial Por Transfer ,30,Ferrero Rocher 3 unidades,https://clientes.dfvsrl.com.ar/producto-detail/270214,"
-"$  2.904,81,Vanguard PLUS CPVCV X DOSIS,Zoetis,""Vacuna, irus de parvo y corona caninos."",Perro,""Vacuna, biologicos"",Promo Especial Por Transfer ,30,vino,https://clientes.dfvsrl.com.ar/producto-detail/270215,"
+Precio;Producto;Laboratorio;Categoria;Especie;Composicion;Promocion;Unidades M√≠nimas;Obsequio;Enlace a la compra;Producto Relacionados
+$ 20.000 ;PAUL LEPTO X DOSIS;Paul;Biologicos, Vacuna;Perro;Biologicos;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270178;
+$ 30.000 ;simparica perros de 10 a 25 kg fluralaner ;Zoetis;antiparasitario con fluralaner;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270178;
+$ 39.270 ;BRAVECTO  2 A 4.5 KG. (112.5 MG);Msd;antiparasitario con fluralaner;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270179;
+$ 41.522 ;BRAVECTO  4.5 A 10 KG. (250 MG);Msd;antiparasitario con fluralaner;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270180;
+$ 58.413 ;BRAVECTO 10 A 20 KG. (500 MG);Msd;antiparasitario con fluralaner;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270181;
+$ 63.903 ;BRAVECTO 20 A 40 KG. (1000 MG);Msd;antiparasitario con fluralaner;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270182;
+$ 69.533 ;BRAVECTO 40 A 56 KG. (1400 MG);Msd;antiparasitario con fluralaner;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270183;
+$ 40.445 ;BRAVECTO GATO SPOTON  CHICO 1.2 A 2.8 KG;Msd;antiparasitario con fluralaner;Gato;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270184;
+$ 42.768 ;BRAVECTO GATO SPOTON  MED. 2.8 A 6.25 KG;Msd;antiparasitario con fluralaner;Gato;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270185;
+$ 60.165 ;BRAVECTO GATO SPOTON GDE. 6.25 A 12.5 KG;Msd;antiparasitario con fluralaner;Gato;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270186;
+$ 13.064 ;SIMPARICA  5 MG 1.3 A 2.5 KG;zoetis;Antiparasitario Sarolaner;Perro;Sarolaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270178;
+$ 14.131 ;SIMPARICA  10 MG 2.5 A 5 KG;zoetis;Antiparasitario Sarolaner;Perro;Sarolaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270178;
+$ 14.398 ;SIMPARICA  20 MG 5 A 10 KG.;zoetis;Antiparasitario Sarolaner;Perro;Sarolaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270179;
+$ 18.664 ;SIMPARICA  40 MG 10 A 20 KG.;zoetis;Antiparasitario Sarolaner;Perro;Sarolaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270180;
+$ 21.863 ;SIMPARICA  80 MG 20 A 40 KG.;zoetis;Antiparasitario Sarolaner;Perro;Sarolaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270181;
+$ 26.070 ;SIMPARICA 120 MG 40 A 60 KG.;zoetis;Antiparasitario Sarolaner;Perro;Sarolaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270182;
+$ 13.743 ;SIMPARICA TRIO H02.5 DORADO;zoetis;Antiparasitario Sarolaner Moxidectina Pirantel;Perro;Sarolaner, Moxidectina, Pirantel;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270183;
+$ 14.595 ;SIMPARICA TRIO H05 PURPURA;zoetis;Antiparasitario Sarolaner Moxidectina Pirantel;Perro;Sarolaner, Moxidectina, Pirantel;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270184;
+$ 15.421 ;SIMPARICA TRIO H10 CARAMELO;zoetis;Antiparasitario Sarolaner Moxidectina Pirantel;Perro;Sarolaner, Moxidectina, Pirantel;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270185;
+$ 18.741 ;SIMPARICA TRIO H20 AZUL;zoetis;Antiparasitario Sarolaner Moxidectina Pirantel;Perro;Sarolaner, Moxidectina, Pirantel;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270186;
+$ 22.372 ;SIMPARICA TRIO H40 VERDE;zoetis;Antiparasitario Sarolaner Moxidectina Pirantel;Perro;Sarolaner, Moxidectina, Pirantel;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270178;
+$ 27.923 ;SIMPARICA TRIO H60 MARRON;zoetis;Antiparasitario Sarolaner Moxidectina Pirantel;Perro;Sarolaner, Moxidectina, Pirantel;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270178;
+$ 29.042 ;POWER  GOLD DE 02 A 4.5 KG 12SEM;BROUWER;Antiparasitario Externo Fluralaner 13,64 % p/p;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270179;
+$ 30.616 ;POWER  GOLD DE 04 A 10 KG 12SEM;BROUWER;Antiparasitario Externo Fluralaner 13,64 % p/p;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270180;
+$ 42.885 ;POWER  GOLD DE 10 A 20 KG 12SEM;BROUWER;Antiparasitario Externo Fluralaner 13,64 % p/p;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270181;
+$ 48.929 ;POWER  GOLD DE 20 A 40 KG 12SEM;BROUWER;Antiparasitario Externo Fluralaner 13,64 % p/p;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270182;
+$ 59.372 ;POWER  GOLD DE 40 A 56 KG 12SEM;BROUWER;Antiparasitario Externo Fluralaner 13,64 % p/p;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270183;
+$ 15.225 ;POWER 1 MES GOLD DE 02 A 4.5 KG;BROUWER;Antiparasitario Fluralaner 45 mg;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270184;
+$ 16.170 ;POWER 1 MES GOLD DE 04 A 10 KG;BROUWER;Antiparasitario Fluralaner 100 mg;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270185;
+$ 20.685 ;POWER 1 MES GOLD DE 10 A 20 KG;BROUWER;Antiparasitario Fluralaner 200 mg;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270186;
+$ 23.835 ;POWER 1 MES GOLD DE 20 A 40 KG;BROUWER;Antiparasitario Fluralaner 400 mg;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;cuaderno;Comprando 30 unidades te llevas una libreta DFV;
+$ 27.300 ;POWER 1 MES GOLD DE 40 A 56 KG;BROUWER;Antiparasitario Fluralaner 560 mg;Perro;Fluralaner;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270178;
+$ 10.298 ;POWER COMP. GATO/PERRO  2.5 A 5 KG X 1C;BROUWER;Antiparasitario;Ambos;Spinosad;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270179;
+$ 11.493 ;POWER COMP. GATO/PERRO  5 A 10 KG X 1C;BROUWER;Antiparasitario;Ambos;Spinosad;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270180;
+$ 12.736 ;POWER COMP. GATO/PERRO 10 A 20 KG X 1C;BROUWER;Antiparasitario;Ambos;Spinosad;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270181;
+$ 15.949 ;POWER COMPRIMIDO 20 A 30 KG X 1 C 2100MG;BROUWER;Antiparasitario, Spinosad.;Perro;Spinosad;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270182;
+$ 18.717 ;POWER COMPRIMIDO 30 A 40 KG X 1 C 2800MG;BROUWER;Antiparasitario, Fipronil;Perro;Fipronil;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270183;
+$ 27.931 ;POWER F SPRAY X 100 ML.;BROUWER;Antiparasitario, Fipronil;Perro;Fipronil;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270184;
+$ 40.888 ;POWER F SPRAY X 250 ML.;BROUWER;Antiparasitario, Imidacloprid 8 %;Perro;Imidacloprid;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270185;
+$ 4.458 ;POWER GATO H/4 KG;BROUWER;Antiparasitario, Imidacloprid 8 %;Gato;Imidacloprid;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270186;
+$ 4.918 ;POWER GATO H/8 KG.;BROUWER;Antiparasitario, Imidacloprid 10 g., Metopreno 4,8 g.;Gato;Imidacloprid, Metopreno;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270179;
+$ 5.195 ;POWER MET GATO H/4 KG;BROUWER;Antiparasitario, Imidacloprid 10 g., Metopreno 4,8 g.;Gato;Imidacloprid, Metopreno;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270180;
+$ 5.735 ;POWER MET GATO H/8 KG;BROUWER;Antiparasitario, Imidacloprid 0,5 g. Permetrina 2 g.;Gato;Imidacloprid, Permetrina;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270181;
+$ 5.330 ;POWER ULTRA DE 02 A 04 KG. X 0.7 ML.;BROUWER;Antiparasitario, Imidacloprid 5,1g. Permetrina 40g. But√≥xido de piper.;Perro;Imidacloprid, Permetrina, Butoxido de piper;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270182;
+$ 5.793 ;POWER ULTRA DE 04 A 10 KG. X 1.75 ML;BROUWER;Antiparasitario, Imidacloprid 5,1g. Permetrina 40g. But√≥xido de piper.;Perro;Imidacloprid, Permetrina, Butoxido de piper;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270183;
+$ 6.496 ;POWER ULTRA DE 11 A 20 KG. X 3.75 ML.;BROUWER;Antiparasitario, Imidacloprid 5,1g. Permetrina 40g. But√≥xido de piper.;Perro;Imidacloprid, Permetrina, Butoxido de piper;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270184;
+$ 8.770 ;POWER ULTRA DE 21 A 40 KG. X 7 ML.;BROUWER;Antiparasitario, Imidacloprid 5,1g. Permetrina 40g. But√≥xido de piper.;Perro;Imidacloprid, Permetrina, Butoxido de piper;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270185;
+$ 11.008 ;POWER ULTRA DE 41 A 60 KG. X 10.5 ML;BROUWER;Acepromacina maleato 1 %;Perro;Acepromacina Meleato;Promo Repo de todos los Productos Suma unidades y alcanz√° la m√°xima;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270186;
+$ 11.948 ;MELTRA ENDECTOCIDA 1% X 50 ML.;BROUWER;Antiparasitario externo e interno.;Perro;Endectocida;llevat√© comprando 700 unidades una gisfcard;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270187;
+$ 69.493 ;MELTRA ENDECTOCIDA 3.15 X 500 ML;BROUWER;Antiparasitario externo e interno.;Perro;Endectocida;llevat√© comprando 700 unidades una gisfcard;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270188;
+$ 42.104 ;MELTRA ENDECTOCIDA X 500 CC.;BROUWER;Antiparasitario externo e interno.;Perro;Endectocida;llevat√© comprando 700 unidades una gisfcard;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270189;
+$ 4.517 ;MELTRA GOLD 20 KG X 2 COMP (1 C/10 KG);BROUWER;Antiparasitario interno para el control de nematodos intestinales, tenias y giardias.;Perro;Ivemectina;llevat√© comprando 700 unidades una gisfcard;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270190;
+$ 7.383 ;MELTRA GOLD 60 KG X 3 COMP (1 C/20 KG);BROUWER;Antiparasitario interno para el control de nematodos intestinales, tenias y giardias.;Perro;Ivemectina;llevat√© comprando 700 unidades una gisfcard;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270191;
+$ 6.981 ;MELTRA SPOT ON FELINOS DE 2 A 4 KG.;BROUWER;Antiparasitario interno felinos.;Gato;Ivemectina;llevat√© comprando 700 unidades una gisfcard;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270192;
+$ 7.771 ;MELTRA SPOT ON FELINOS DE 4 A 8 KG.;BROUWER;Antiparasitario interno felinos.;Gato;Oxbendazol, Praziquantel;llevat√© comprando 700 unidades una gisfcard;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270193;
+$ 7.342 ;MELTRA SUSPENSION X 15 ML;BROUWER;Antiparasitario interno;Gato;Afoxolaner, Milbemicina, Oxima;llevat√© comprando 700 unidades una gisfcard;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270194;
+$ 14.007 ;NEXGARD COMBO GATO 0.8-2.5 KG S;boehringer ingelheim; Antiparasitario Externo;Gato;Afoxolaner, Milbemicina, Oxima;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270187;
+$ 15.741 ;NEXGARD COMBO GATO 2.6-7.5 KG L;boehringer ingelheim; Antiparasitario Externo;Gato;Afoxolaner, Milbemicina, Oxima;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270188;
+$ 13.675 ;NEXGARD H04 KG X 1 S (O.5G);boehringer ingelheim; Antiparasitario Externo;Perro;Afoxolaner;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270189;
+$ 14.962 ;NEXGARD H10 KG X 1 M (1.25G);boehringer ingelheim; Antiparasitario Externo;Perro;Afoxolaner;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270190;
+$ 19.572 ;NEXGARD H25 KG X 1 L (3G);boehringer ingelheim; Antiparasitario Externo;Perro;Afoxolaner;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270191;
+$ 23.137 ;NEXGARD H50 KG X 1 XL (6G);boehringer ingelheim; Antiparasitario Externo;Perro;Afoxolaner;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270192;
+$ 15.800 ;NEXGARD SPECTRA NEXGARD H03,5 KG.(XS);boehringer ingelheim; Antiparasitario, Interno, Externo;Perro;Afoxolaner, Milbemicina oxima;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270193;
+$ 16.904 ;NEXGARD SPECTRA NEXGARD H07,5 KG.(S);boehringer ingelheim; Antiparasitario, Interno, Externo;Perro;Afoxolaner, Milbemicina oxima;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270194;
+$ 18.716 ;NEXGARD SPECTRA NEXGARD H15 KG.(M);boehringer ingelheim; Antiparasitario, Interno, Externo;Perro;Afoxolaner, Milbemicina oxima;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270195;
+$ 24.542 ;NEXGARD SPECTRA NEXGARD H30 KG.(L);boehringer ingelheim; Antiparasitario, Interno, Externo;Perro;Afoxolaner, Milbemicina oxima;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270196;
+$ 29.241 ;NEXGARD SPECTRA NEXGARD H60 KG.(XL);boehringer ingelheim; Antiparasitario, Interno, Externo;Perro;Afoxolaner, Milbemicina oxima;Promo Cerrada Con Nexgard comrando 100 te llevas un Micro-onda  ;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270197;
+$ 5.417 ;FRONTLINE PLUS  GATO X 1 P.;boehringer ingelheim;Antiparasitario externo.;Gato;Fipronil 5 mg/kg. Metopreno 6 mg/kg.;Promo Especial Por Transfer ;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270198;
+$ 6.262 ;FRONTLINE PLUS  CHICO X 1 P.;boehringer ingelheim;Antiparasitario externo.;Gato;Fipronil 6,7 mg/kg. Metopreno 6 mg/kg.;Promo Especial Por Transfer ;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270199;
+$ 6.762 ;FRONTLINE PLUS  MED. X 1 P.;boehringer ingelheim;Antiparasitario externo.;Gato;Fipronil 6,7 mg/kg. Metopreno 6 mg/kg.;Promo Especial Por Transfer ;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270200;
+$ 9.133 ;FRONTLINE PLUS GRANDE X 1 P.;boehringer ingelheim;Antiparasitario externo.;Gato;Fipronil 6,7 mg/kg. Metopreno 6 mg/kg.;Promo Especial Por Transfer ;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270201;
+$ 11.905 ;FRONTLINE PLUS XL X 1 P.;boehringer ingelheim;Antiparasitario externo.;Gato;Fipronil 6,7 mg/kg. Metopreno 6 mg/kg.;Promo Especial Por Transfer ;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270202;
+$ 3.886 ;FRONTLINE SPOT ON  GATO X 1 P.;boehringer ingelheim;Antiparasitario externo.;Gato;Fipronil 10 %.;Promo Especial Por Transfer ;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270203;
+$ 4.251 ;FRONTLINE SPOT ON  CH X 1 P.;boehringer ingelheim;Antiparasitario externo.;Gato;Fipronil 10 %.;Promo Especial Por Transfer ;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270204;
+$ 4.620 ;FRONTLINE SPOT ON  MED X 1 P.;boehringer ingelheim;Antiparasitario externo.;Gato;Fipronil 10 %.;Promo Especial Por Transfer ;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270205;
+$ 5.966 ;FRONTLINE SPOT ON GDE X 1 P.;boehringer ingelheim;Antiparasitario externo.;Gato;Fipronil 10 %.;Promo Especial Por Transfer ;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270206;
+$ 12.786 ;FRONTLINE SPRAY X 100 ML;boehringer ingelheim;Antiparasitario externo.;Ambos;Fipronil 0,25 g.;Promo Especial Por Transfer ;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270207;
+$ 19.518 ;FRONTLINE SPRAY X 250 ML;boehringer ingelheim;Antiparasitario externo.;Ambos;Fipronil 0,25 g.;Promo Especial Por Transfer ;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270208;
+$ 9.628 ;Felocell  3  cada DOSIS;Zoetis;Vacunas , Biologicos, triple felina. ;Gato;Vacuna, biologicos;Promo Especial Por Transfer ;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270209;
+$ 7.773 ;Vanguard PLUS 5  X DOSIS;Zoetis;Vacuna, Virus de distemper, adenovirus, parainfluenza y parvo caninos.;Perro;Vacuna, biologicos;Promo Especial Por Transfer ;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270210;
+$ 9.661 ;Vanguard PLUS 5CV X DOSIS;Zoetis;Vacuna, Virus de distemper, adenovirus, parainfluenza, parvo y corona caninos.;Perro;Vacuna, biologicos;Promo Especial Por Transfer ;30;M√°xima Bonificaci√≥n;https://clientes.dfvsrl.com.ar/producto-detail/270211;
+$ 10.067 ; Vanguard PLUS 5L4 X DOSIS;Zoetis;Vacuna, Virus de distemper, adenovirus, parainfluenza, parvo y leptospira caninos (4 serovares).;Perro;Vacuna, biologicos;Promo Especial Por Transfer ;30;cuaderno;https://clientes.dfvsrl.com.ar/producto-detail/270212;
+$ 11.204 ;Vanguard PLUS 5L4CV X DOSIS;Zoetis;Vacuna, Virus de distemper, adenovirus, parainfluenza, parvo, corona y leptospira caninos (4 serovares).;Perro;Vacuna, biologicos;Promo Especial Por Transfer ;30;Una Cerveza;https://clientes.dfvsrl.com.ar/producto-detail/270213;
+$ 2.094 ;Vanguard PLUS CPV X DOSIS;Zoetis;Vacuna, Virus de parvo canino.;Perro;Vacuna, biologicos;Promo Especial Por Transfer ;30;Ferrero Rocher 3 unidades;https://clientes.dfvsrl.com.ar/producto-detail/270214;
+$ 2.904 ;Vanguard PLUS CPVCV X DOSIS;Zoetis;Vacuna, irus de parvo y corona caninos.;Perro;Vacuna, biologicos;Promo Especial Por Transfer ;30;vino;https://clientes.dfvsrl.com.ar/producto-detail/270215;
+$24.150,00;PROTE-CIS ARTICULAR X 60 COMP.;AFFORD S.A.;ANTIARTROSICO;Perro,Gato;D-Glucosamina 400 mg. Condroitin Sulfato: 100 mg. Selenito de Sodio: 5 mg. Vitamina C: 30 mg. Vitamina E: 50 mg. Manganeso Gluconato.;;;;;
+$12.977,00;FORMULA ANTIARTROSICA X 100 ML.;ATON LAB.;ANTIARTROSICO;Perro,Gato,Equino;Glucosamina sulfato como sal sodica 25 grs. Acido Ascorborico 4 grs. Polvo deshidratado de Perna canaliculus 4 grs. Excipientes y saborizantes csp. 100ml;;;;;
+$5.287,00;FORMULA ANTIARTROSICA X 30 ML.;ATON LAB.;ANTIARTROSICO;Perro,Gato,Equino;Glucosamina sulfato como sal sodica 25 grs. Acido Ascorborico 4 grs. Polvo deshidratado de Perna canaliculus 4 grs. Excipientes y saborizantes csp. 100ml;;;;;
+$7.699,00;FORMULA ANTIARTROSICA X 50 ML.;ATON LAB.;ANTIARTROSICO;Perro,Gato,Equino;Glucosamina sulfato como sal sodica 25 grs. Acido Ascorborico 4 grs. Polvo deshidratado de Perna canaliculus 4 grs. Excipientes y saborizantes csp. 100ml;;;;;
+$111.769,00;LEGEND VIAL X 4 ML.;BOEHRINGER;ANTIARTROSICO;Caninos y equinos;Acido hialurónico 10 mg/ml.;;;;;
+$24.848,00;SERAQUIN 2 MG X 60 COMP.;BOEHRINGER;ANTIARTROSICO;Caninos;"Clorhidrato de glucosamina 500; Condroitín sulfato sódico 380; extracto tumérico 50";;;;;
+$21.870,50;ARTRIN (PALATABLE) X 30 COMP.;BROUWER;ANTIARTROSICO;Perro,Gato;Glucosamina sulfato 500 mg. Condroitín sulfato 100 mg. Manganeso sulfato 10 mg / comp;;;;;
+$28.661,40;ARTRIN PLUS X 18 COMP.;BROUWER;ANTIARTROSICO;Perro;Glucosamina sulfato 500 mg. Condroitín sulfato 100 mg. Manganeso sulfato 10 mg / comp. Carprofeno 110 mg.;;;;;
+$35.676,00;OL TRANS FLEX HOSPITALARIO (70 COMP);HOLLIDAY;ANTIARTROSICO;Perro;Metilsulfonilmetano (msm), Glucosamina sulfato, Ácido ascórbico, Manganeso, gluconato.;;;;;
+$11.448,00;OL TRANS FLEX X 21 CS;HOLLIDAY;ANTIARTROSICO;Perro;"Glucosamina Sulfato 440 mg.
+ Metilsulfonilmetano (MSM) 400 mg.
+ Ácido Ascórbico 66 mg.
+ Manganeso Gluconato 10 mg";;;;;
+$10.507,00;OL TRANS POLVO X 80 GR;HOLLIDAY;ANTIARTROSICO;Perro,Gato;L- Metionina, Trisosfato de adenosina, L- Cistina, Ciaanocolabamina, Acido Fólico, Colina, Calcio…;;;;;
+$29.865,00;CARTILAGO FORTE CD X 64 COMP.;J'ANVIER S.R.L.;ANTIARTROSICO;Perro,Gato;Condroitín sulfato, Glucosamina, Manganeso.;;;;;
+$16.229,00;CARTILAGO FORTE CLASSIC X 32 C;J'ANVIER S.R.L.;ANTIARTROSICO;Perro,Gato;Condroitín sulfato, Glucosamina, Manganeso.;;;;;
+$56.805,00;CARTILAGO FORTE CLASSIC X 120 C;J'ANVIER S.R.L.;ANTIARTROSICO;Perro,Gato;Condroitín sulfato, Glucosamina, Manganeso.;;;;;
+$16.229,00;CARTILAGO SENIOR CLASSIC X 32 COMP.;J'ANVIER S.R.L.;ANTIARTROSICO;Perro,Gato;Condroitín sulfato, Glucosamina, Taurina, Omega 3, Vitamina E, Cobre y Zinc.;;;;;
+$56.805,00;CARTILAGO SENIOR CLASSIC X 120 COMP.;J'ANVIER S.R.L.;ANTIARTROSICO;Perro,Gato;Condroitín sulfato, Glucosamina, Taurina, Omega 3, Vitamina E, Cobre y Zinc.;;;;;
+$8.786,97;COLOTRIN + HA CATS POMO X 80 GR.;JOHN MARTIN;ANTIARTROSICO;Gato;Condroitín, sulfato sódico 2,00 g, Glucosamina, clorhidrato 3,00 g, Metilsulfonilmetano 5,00 g, Ácido hialurónico, sal sódica 0,15 g, Magnesio cloruro, hexahidrato 0,30 g, Zinc sulfato, heptahidrato 0,07g, Aceite de hígado de bacalao 3,00 g.;;;;;
+$15.219,80;COLOTRIN + HA DOG POMO X 200 GR.;JOHN MARTIN;ANTIARTROSICO;Perro;Condroitín, sulfato sódico 2,00 g, Glucosamina, clorhidrato 3,00 g, Metilsulfonilmetano 5,00 g, Ácido hialurónico, sal sódica 0,15 g, Magnesio cloruro, hexahidrato 0,30 g, Zinc sulfato, heptahidrato 0,07g, Aceite de hígado de bacalao 3,00 g.;;;;;
+$7.966,29;COLOTRIN + HA DOGS POMO X 80 GR.;JOHN MARTIN;ANTIARTROSICO;Perro;Condroitín, sulfato sódico 2,00 g, Glucosamina, clorhidrato 3,00 g, Metilsulfonilmetano 5,00 g, Ácido hialurónico, sal sódica 0,15 g, Magnesio cloruro, hexahidrato 0,30 g, Zinc sulfato, heptahidrato 0,07g, Aceite de hígado de bacalao 3,00 g.;;;;;
+$17.210,30;COLOTRIN PALATABLE X 30 COMP;JOHN MARTIN;ANTIARTROSICO;Perro,Gato;Glucosamina clorhidrato 300 mg. Condroitín Sulfato 200 mg. Metilsulfonilmetano 500 mg.;;;;;
+$65.204,60;ARTROSAN INY EQUINO INTRAMUSCULAR X 6 ML;KONIG S.A.;ANTIARTROSICO;Equino;Pentosan Polisulfato Sódico 250 mg;;;;;
+$83.520,40;ARTROSAN INY. X 10 ML (CANINO);KONIG S.A.;ANTIARTROSICO;Perro,Gato;Pentosan Polisulfato Sodico 6 g;;;;;
+$5.892,42;POLADIN CACHORROS SUSP. X 100 ML;KUALCOS;ANTIARTROSICO;Perro,Gato;Fosfato Tricílcico 9 g. Glucosamina clorhidrato 2 g. Vitamina C 500 mg. Vitamina A 30000 UI. Vitamina D3 3250 UI. Vitamina E 275 mg. Acido F_lico 83,3 mg.;;;;;
+$21.875,30;POLADIN GERIATRICO PALAT. X 30 COMP.;KUALCOS;ANTIARTROSICO;Perro,Gato;Glucosamina Clorhidrato 400 mg, Condroitin Sulfato Sódico 320 mg, Vitamina E Acetato 50%, Manganeso Gluconato.;;;;;
+$10.455,40;POLADIN MAX CACHORROS X 50 COMP;KUALCOS;ANTIARTROSICO;Perro,Gato;Cada 100 ml de suspensión contiene: Fosfato tricálcico 7,50 g, Glucosamina Clorhidrato 2,00 g, Vitamina C 500,00 mg, y otras vitaminas;;;;;
+$20.809,70;POLADIN MAX FORTE PALATABLE X 30 COMP.;KUALCOS;ANTIARTROSICO;Perro,Gato;Glucosamina Clorhidrato 400 mg, Condroitin Sulfato Sódico 200 mg, Metil Sulfonil Metano 500 mg;;;;;
+$11.625,80;POLADIN MAX PALATABLE X 30 COMP.;KUALCOS;ANTIARTROSICO;Perro,Gato;Glucosamina Clorhidrato 560 mg, Metil Sulfonil Metano 500 mg, Vitamina E 50% 100 mg;;;;;
+$48.000,00;ACS INY. 16 % 5 VIALES X 5 CC.;L.T.F.;ANTIARTROSICO;Perro,Gato;Sulfato de Condrotin 16%, Sal sódica dihidrato, Timerosal;;;;;
+$38.000,00;ACS INY. 16 % X 25 ML.;L.T.F.;ANTIARTROSICO;Perro,Gato;Sulfato de Condrotin 16%, Sal sódica dihidrato, Timerosal;;;;;
+$19.963,30;CONDROITIN X 5 ML;LABYES S.A.;ANTIARTROSICO;Caninos y Felinos;Condroitín Sulfato A al 6%.;;;;;
+$94.768,10;OSTEO CART PLUS X 120 COMP.;LABYES S.A.;ANTIARTROSICO;Caninos y Felinos;Glucosamina 220,87 mg, DL-Metionina 52,2 mg, L-Cisteína 8,35 mg, Betaína 4,18 mg, Histidina 4,18 mg, Vitamina B6 8,35 mg, Vitamina E 6,26 mg, Gluconato de Zinc 16,91 mg, Gluconato de Magnesio 10,46 mg, Gluconato de Manganeso 10,46 mg, Glicinato de Cobre 1,46 mg, Selenito de Sodio 0,005 mg,;;;;;
+$23.692,00;OSTEO CART PLUS X 30 COMP.;LABYES S.A.;ANTIARTROSICO;Caninos y Felinos;Glucosamina 220,87 mg, DL-Metionina 52,2 mg, L-Cisteína 8,35 mg, Betaína 4,18 mg, Histidina 4,18 mg, Vitamina B6 8,35 mg, Vitamina E 6,26 mg, Gluconato de Zinc 16,91 mg, Gluconato de Magnesio 10,46 mg, Gluconato de Manganeso 10,46 mg, Glicinato de Cobre 1,46 mg, Selenito de Sodio 0,005 mg,;;;;;
+$12.036,00;SOSTEN ART 25 X 30 COMP.;MAYORS;ANTIARTROSICO;Perro;L-Glutamina 0,1 g. D-Glucosamina 0,1 g. L-Lisina 0,075 g. L-Prolina 0,075 g. D-L-Metionina 0,15 g. L-Arginina 0,075 g. Vitamina A: 0,0015 g. Vitamina B6: 0,009 g. D-L Calcio, pantotenato: 0,04 g. Vitamina E: 0,0225 g. Manganesio, sulfato: 0,002 g.;;;;;
+$22.352,00;SOSTEN ART 25 X 60 COMP;MAYORS;ANTIARTROSICO;Perro;Antiartrósico, regenerador articular, condrogenético.;;;;;
+$35.427,00;SOSTEN ART 25 X 100 COMP;MAYORS;ANTIARTROSICO;Perro;Antiartrósico, regenerador articular, condrogenético.;;;;;
+$35.743,00;SOSTEN CG INY 5 AMPOLLAS X 5 ML;MAYORS;ANTIARTROSICO;PErro,Gato,Equino;Condroitín Sulfato 12 g. Glucosamina sulfato 20 g;;;;;
+$5.092,65;DRONTAL GATOS X 2 COMP;BAYER;ANTIPARASITARIO INTERNO;Gato;Cada tableta cont: Pirantel 230 mg. + Praziquantel 20 mg.;Antiparasitario interno de amplio espectro.;;;;
+$7.674,66;DRONTAL PLUS 35 SAB. X 1 COMP;BAYER;ANTIPARASITARIO INTERNO;Perro;Cada tableta contiene: Febantel 525 mg + Pyrantel Embonato 504 + Praziquantel 175 mg;Antiparasitario interno de amplio espectro.;;;;
+$5.770,87;DRONTAL PLUS SABORIZADO X 2 COMP.;BAYER;ANTIPARASITARIO INTERNO;Perro;Cada tableta contiene: Pyrantel, emboato: 144 mg + Praziquantel: 50 mg. + Febantel: 150 mg.;Antiparasitario interno de amplio espectro.;;;;
+56588;VIRBAC ENDOGARD 2,5 PALAT X 24 COMP;BIOGENESIS BAGO S.A.;ANTIPARASITARIO INTERNO;Perro;Febantel 37,5 mg. Pamoato de Pirantel 36 mg. Praziquantel 12,5 mg. Ivermectina 0,015 mg.;Antiparasitario interno.;;;;
+27800;VIRBAC ENDOGARD 10 PALAT X 24 COMP;BIOGENESIS BAGO S.A.;ANTIPARASITARIO INTERNO;Perro;Febantel 150 mg. Pamoato de Pirantel 144 mg. Praziquantel 50 mg. Ivermectina 0,06 mg;Antiparasitario interno.;;;;
+48650;VIRBAC ENDOGARD 30 PALAT X 24 COMP;BIOGENESIS BAGO S.A.;ANTIPARASITARIO INTERNO;Perro;Febantel 450 mg. Pamoato de Pirantel 432 mg. Praziquantel 150 mg. Ivermectina 0,18 mg.;Antiparasitario interno.;;;;
+$11.885,80;EQVALAN GOLD PASTA X 1 JGA.;BOEHRINGER;ANTIPARASITARIO INTERNO;Equinos;Ivermectina 1,55 g. Praziquantel 7,75 g.;Antiparasitario interno de amplio espectro.;;;;
+$8.976,60;EQVALAN PASTA X 1 JGA.;BOEHRINGER;ANTIPARASITARIO INTERNO;Equinos;Ivermectina 1,87 %.;Antiparasitario interno.;;;;
+$183.653,00;IVOMEC F X 500 ML.;BOEHRINGER;ANTIPARASITARIO INTERNO;Bovinos;Ivermectina al 1 % y clorsulón al 10 %.;Control efectivo de los parásitos gastrointestinales;;;;
+$14.176,00;IVOMEC INY. X 50 ML;BOEHRINGER;ANTIPARASITARIO INTERNO;Bovinos, ovinos y porcinos:;Ivermectina Merial 1%.;Antiparasitario interno.;;;;
+$60.279,00;IVOMEC INY. X 500 ML;BOEHRINGER;ANTIPARASITARIO INTERNO;Bovinos, porcinos;ivemectina 1.0 g y excipientes c.s.p 100 ml;Antiparasitario externo e interno.;;;;
+$11.948,90;MELTRA ENDECTOCIDA 1% X 50 ML.;BROUWER;ANTIPARASITARIO INTERNO;Bovino;Ivermectina 1%;Antiparasitario externo e interno.;;;;
+$69.493,20;MELTRA ENDECTOCIDA 3.15 X 500 ML;BROUWER;ANTIPARASITARIO INTERNO;;Ivermectina 1%;Antiparasitario externo e interno.;;;;
+$42.104,30;MELTRA ENDECTOCIDA X 500 CC.;BROUWER;ANTIPARASITARIO INTERNO;;Ivermectina 1%;Antiparasitario externo e interno.;;;;
+$4.517,28;MELTRA GOLD 20 KG X 2 COMP (1 C/10 KG);BROUWER;ANTIPARASITARIO INTERNO;Perro;Oxbendazol, Praziquantel;Antiparasitario interno para el control de nematodos intestinales, tenias y giardias.;;;;
+$7.383,84;MELTRA GOLD 60 KG X 3 COMP (1 C/20 KG);BROUWER;ANTIPARASITARIO INTERNO;Perro;Oxbendazol, Praziquantel;Antiparasitario interno para el control de nematodos intestinales, tenias y giardias.;;;;
+$6.981,31;MELTRA SPOT ON FELINOS DE 2 A 4 KG.;BROUWER;ANTIPARASITARIO INTERNO;Gato;Praziquantel 9,6 g. Ivermectina 0,8 g.;Antiparasitario interno felinos.;;;;
+$7.771,59;MELTRA SPOT ON FELINOS DE 4 A 8 KG.;BROUWER;ANTIPARASITARIO INTERNO;Gato;Albendazol 9 %;Antiparasitario interno felinos.;;;;
+$7.342,62;MELTRA SUSPENSION X 15 ML;BROUWER;ANTIPARASITARIO INTERNO;Perro,Gato;Metronidazol 250 mg. Azitromicina 100 mg / comp;Antiparasitario interno;;;;
+$152.460,00;PIPERAZINA 10 X 100 GR. ELMER;ELMER;ANTIPARASITARIO INTERNO;;;;;;;
+$15.246,00;PIPERAZINA X 100 GR. ELMER;ELMER;ANTIPARASITARIO INTERNO;;;;;;;
+$1.998,00;PRAZIQUANTEL PLUS 40 KG. X 4 COMP;ELMER;ANTIPARASITARIO INTERNO;;;;;;;
+4557;VERMICAN X 20 ML;ELMER;ANTIPARASITARIO INTERNO;;Fenbendazol 10 %.;Antiparasitario interno.;;;;
+$13.657,00;IVERMECTINA 250 X 6 COMP;HOLLIDAY;ANTIPARASITARIO INTERNO;Perro;Ivermectina 250 mcg/comprimido.;Antiparasitario interno.;;;;
+7721;TOTAL FULL CACHORROS X 15 ML.;HOLLIDAY;ANTIPARASITARIO INTERNO;Perro;Pirantel base (Como Pamoato) 5 mg. Fenbend 50 mg.;Antiparasitario interno.;;;;
+10690;TOTAL FULL CG PERROS Y GATOS X 15 ML.;HOLLIDAY;ANTIPARASITARIO INTERNO;Perro,Gato;Toltrazuril 10 mg. Fenbendazol 50 mg.;Antiparasitario interno.;;;;
+75732;TOTAL FULL CG X 150 ML.;HOLLIDAY;ANTIPARASITARIO INTERNO;Perro,Gato;Toltrazuril 10 mg. Fenbendazol 50 mg.;Antiparasitario interno.;;;;
+7897;TOTAL FULL GATOS SUSP. X 15 ML.;HOLLIDAY;ANTIPARASITARIO INTERNO;Gato;Praziquantel 5 mg. Pirantel base (Como Pamoato) 20 mg. Fenbendazol 50 mg;Antiparasitario interno de amplio espectro.;;;;
+6196;TOTAL FULL LC GATOS X 2 COMP. PALAT.;HOLLIDAY;ANTIPARASITARIO INTERNO;Gato;Praziquantel 20 mg. Pirantel base (Como Pamoato) 80 mg. Fenbendazol 200 mg.;Antiparasitario interno palatable de amplio espectro. Sistema de Liberación Prolongada.;;;;
+5294;TOTAL FULL LC H/10 KG. X 2 COMP. PALAT.;HOLLIDAY;ANTIPARASITARIO INTERNO;Perro;Praziquantel 25 mg. Pirantel base (Como Pamoato) 25 mg. Fenbendazol 250 mg.;Antiparasitario interno palatable de amplio espectro. Sistema de Liberación Prolongada.;;;;
+6240;TOTAL FULL LC H/20 KG. X 2 COMP. PALAT.;HOLLIDAY;ANTIPARASITARIO INTERNO;Perro;Praziquantel 50 mg. Pirantel base (Como Pamoato) 50 mg. Fenbendazol 500 mg;Antiparasitario interno palatable de amplio espectro. Sistema de Liberación Prolongada.;;;;
+10595;TOTAL FULL LC H/60 KG. X 3 COMP. PALAT.;HOLLIDAY;ANTIPARASITARIO INTERNO;Perro;Praziquantel 100 mg. Pirantel base (Como Pamoato) 100 mg. Fenbendazol 1000 mg.;Antiparasitario interno palatable de amplio espectro. Sistema de Liberación Prolongada.;;;;
+$2.459,93;LEVAMISOL INTERBIOL GOT. X 20 ML;INTERBIOL;ANTIPARASITARIO INTERNO;;Levamisol clorhidrato 8%;Antiparasitario interno, inmunomodulador.;;;;
+$6.938,85;LEVAMISOL INTERBIOL INY. X 50 ML;INTERBIOL;ANTIPARASITARIO INTERNO;;Nitrato de Miconazol 2g.;Antiparasitario interno, inmunomodulador.;;;;
+$110.358,00;IMIZOL X 100 ML.;INTERVET ARGENTINA S.A.;ANTIPARASITARIO INTERNO;Bovino,Equino;"Dipropionato de imidocarbo 12 g; Agentes de formulación c.s";anaplasmosis y piroplasmosis.;;;;
+$25.863,50;PANACUR 500 MG. X 10 COMP.;INTERVET ARGENTINA S.A.;ANTIPARASITARIO INTERNO;Perro,Gato;Fenbendazol 500 mg.;Antiparasitario interno.;;;;
+$18.398,00;ALBENDAZOL PLUS JENNER X 50 COMP;JENNER LAFARVET;ANTIPARASITARIO INTERNO;Perro,Gato;Albendazol 300 mg. Praziquantel micronizado 50 mg;Antiparasitario;;;;
+$3.728,18;ASCARICIDA J. MARTIN GOT X 15 ML;JOHN MARTIN;ANTIPARASITARIO INTERNO;Perro,Gato;Biclorhidrato de Piperazina 20 g. Metil bromuro de Homatropina 0,05 g.;Antiparasitario interno.;;;;
+7488,37;TOLZURIL X 3 COMP.;JOHN MARTIN;ANTIPARASITARIO INTERNO;Perro;Toltrazuril 200 g.;Coccidicida de amplio espectro. (igual al troltrazol);;;;
+$3.017,18;BASKEN 4 PERRO CHICO X 4 COMP.;KONIG S.A.;ANTIPARASITARIO INTERNO;Perro;"Cada 100 gramos contiene: Pamoato de Pirantel 24,17 gramos; Pamoato de Oxantel 23,33 gramos; Oxfendazol 18,83 gramos; Praziquantel 8,33 gramos;";Antiparasitario interno de amplio espectro.;;;;
+$5.235,80;BASKEN 4 PERRO GDE. X 4 COMP.;KONIG S.A.;ANTIPARASITARIO INTERNO;Perro;"Cada 100 gramos contiene: Pamoato de Pirantel 24,17 gramos; Pamoato de Oxantel 23,33 gramos; Oxfendazol 18,83 gramos; Praziquantel 8,33 gramos;";Antiparasitario interno de amplio espectro.;;;;
+$6.035,90;BASKEN 4 PERRO GIGANTE X 3 COMP.;KONIG S.A.;ANTIPARASITARIO INTERNO;Perro;"Cada 100 gramos contiene: Pamoato de Pirantel 24,17 gramos; Pamoato de Oxantel 23,33 gramos; Oxfendazol 18,83 gramos; Praziquantel 8,33 gramos;";Antiparasitario interno de amplio espectro.;;;;
+$3.556,17;BASKEN 4 PERRO MED. X 4 COMP.;KONIG S.A.;ANTIPARASITARIO INTERNO;Perro;"Cada 100 gramos contiene: Pamoato de Pirantel 24,17 gramos; Pamoato de Oxantel 23,33 gramos; Oxfendazol 18,83 gramos; Praziquantel 8,33 gramos;";Antiparasitario interno de amplio espectro.;;;;
+$3.491,75;INJECTION I X 50 ML;Z-CEVA;ANTIPARASITARIO INTERNO;;Ivermectina 1%.;Antiparasitario interno y externo inyectable;;;;
+$4.292,00;IVERMEX JERINGA X 12 ML;Z-CEVA;ANTIPARASITARIO INTERNO;Equino;Ivermectina 1%, Praziquantel 5%;Endectocida oral saborizado;;;;
+$6.934,00;IVERMEX PLUS X 12 ML;Z-CEVA;ANTIPARASITARIO INTERNO;Equino;Ivermectina 1%, Praziquantel 5%;Endectocida oral saborizado;;;;
+2069;TRIVERMEX 20 KG X 4 CS PREMIUM;Z-CEVA;ANTIPARASITARIO INTERNO;Perro,Gato;Febendazol 250 mg, Pirantel pamoato 25 mg, Praziquantel 25 mg.;Antiparasitario interno de amplio espectro.;;;;
+2440;TRIVERMEX 40 KG X 4 CS PREMIUM;Z-CEVA;ANTIPARASITARIO INTERNO;Perro,Gato;Praziquantel 50 mg, fenbendazol 500 mg, Pyrantel pamoato 50 mg.;Antiparasitario interno de amplio espectro.;;;;
+3105;TRIVERMEX 60 KG X 6 CS PREMIUM;Z-CEVA;ANTIPARASITARIO INTERNO;Perro,Gato;Praziquantel 50 mg, Fenbendazol 500 mg, Pirantel Pamoato 50 mg;Antiparasitario interno de amplio espectro.;;;;
+2317,67;TRIVERMEX 60 KG. 1 FP X 3 COMP;Z-CEVA;ANTIPARASITARIO INTERNO;Perro,Gato;Praziquantel 50 mg, fenbendazol 500 mg, Pyrantel pamoato 50 mg.;Antiparasitario interno de amplio espectro.;;;;
+29500;TRIVERMEX SUSP. X 100 ML;Z-CEVA;ANTIPARASITARIO INTERNO;Perro,Gato;Fenbendazol 5%, Pirantel Pamoato 1,45% y Praziquantel 0,5 %.;Antiparasitario interno de amplio espectro.;;;;
+3934;TRIVERMEX SUSP. X 15 ML.;Z-CEVA;ANTIPARASITARIO INTERNO;Perro,Gato;Fenbendazol 5%, Pirantel Pamoato 1,45% y Praziquantel 0,5 %.;Antiparasitario interno de amplio espectro.;;;;
+9548;VIRACEL AMP. 75 MG 10 AMP X 1 ML;ATON LAB.;BIOLOGICO;Perro,Gato,Equino;"ANTÏGENO ""O""";Biológico.;;;;
+$2.709,66;BAGOVAC RABIA X DOSIS;BIOGENESIS BAGO S.A.CAD FRIO;BIOLOGICO;Perro,Gato;Suspensión inactivada de virus rábico desarrollado en células BHK.;Vacuna Antirrabica;;;;
+5803,99;VIRBAC CANIGEN MHA2P PUPPY;BIOGENESIS BAGO S.A.CAD FRIO;BIOLOGICO;Perro;Frasco fracción liofilizada: Virus atenuado;Vacuna contra el moquillo, hepatitis y leptospirosis.;;;;
+6895,2;VIRBAC CANIGEN MHA2PPI (QUINTUPLE);BIOGENESIS BAGO S.A.CAD FRIO;BIOLOGICO;Perro;Vacuna contra el moquillo, hepatitis, parvovirosis y tos de las perreras. Fracción liofilizada: Virus moquillo atenuado;Vacuna Quintuple;;;;
+5456,9;VIRBAC CANILEISH (LEISHMANIOSIS);BIOGENESIS BAGO S.A.CAD FRIO;BIOLOGICO;;leishmaniasis;Vacuna contra leishmaniasis;;;;
+8234;VIRBAC FELIGEN CRP X DOSIS;BIOGENESIS BAGO S.A.CAD FRIO;BIOLOGICO;Gato;"Virus de la Rinotraqueítis cepa FVR F2 atenuado 10-5 DICP50; Virus de la Panleucopenia atenuado 10-3 DICP50, Calicivirus cepa F9 atenuada 10-4 DICP50.";Vacuna contra el moquillo, la calcivirosis y la panleucopenia. Triple felina;;;;
+$9.856,40;PUREVAX FEL X DOSIS;BOEHRINGER CAD. DE FRIO;BIOLOGICO;Felinos;Virus Canarypox recombinante Fel-V;Vacuna contra la leucemia felina.;;;;
+$3.523,00;RABISIN X DOSIS;BOEHRINGER CAD. DE FRIO;BIOLOGICO;Caninos y Felinos;Antígeno de rabia inactivado (mínimo 1 U.I.) e hidróxido de aluminio como adyuvante.;Vacuna contra la rabia. Antirrabica;;;;
+$7.298,68;RECOMBITEK C4;BOEHRINGER CAD. DE FRIO;BIOLOGICO;Caninos;Vector Canarypox recombinante expresando las glicoproteína Ha y F del virus del Moquillo Canino, y los siguientes virus vivos modificados: Adenovirus Tipo 2 (Hepatitis infecciosa canina y Adenovirosis), virus de la Parainfluenza y Parvovirus de alto título.;Vacuna QuIntuple Recombinante;;;;
+$8.163,56;RECOMBITEK C6;BOEHRINGER CAD. DE FRIO;BIOLOGICO;Caninos;Vector Canarypox recombinante expresando las glicoproteína Ha y F del virus del Moquillo Canino, y los siguientes virus vivos modificados: Adenovirus Tipo 2 (Hepatitis infecciosa canina y Adenovirosis), Parainfluenza y Parvovirosis de alto título, y una suspensión líquida de cultivos inactivados de Leptospira canícola y L. icterohaemorrhagiae;Vacuna Sextuple con Lepto Recombinante;;;;
+$47.856,20;CANINSULIN FCO X 10 ML.;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro,Gato;Insulina porcina altamente purificada 40 UI/ml. Se presenta como 30 % de insulina-zinc amorfa y 70 % de insulina-zinc cristalina.;Tratamiento de la diabetes mellitus en perros y gatos.;;;;
+$9.363,12;NOBIVAC DHPPI + DILUYTE. X DOSIS;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro;104,0 DICT50 del virus del moquillo canino cepa Onderstepoort, 104,0 DICT50 de adenovirus canino tipo 2 cepa Manhattan LPV3, 107,0 DICT50 de parvovirus canino cepa C154 y 105,5 DICT50 de virus de parainf. canina cepa Cornell;Vacuna quintuple;;;;
+$13.572,20;NOBIVAC DHPPI + LEPTO X DOSIS;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro;104,0 DICT50 del virus del moquillo canino cepa Onderstepoort, 104,0 DICT50 de adenovirus canino tipo 2 cepa Manhattan LPV3, 107,0 DICT50 de parvovirus canino cepa C154 y 105,5 DICT50 de virus de parainf. canina cepa Cornell + virus de leptospirosis canino.;Vacuna sextuple con lepto canina.;;;;
+$12.648,30;NOBIVAC EDGE DAPPV+L4;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro;Virus vivos modificados: Virus del Distemper Canino, Adenovirus Canino Tipo 2, Virus de la Parainfluenza Canina y Parvovirus canino.;Vacuna contra el distemper, adenovirus tipo 2, parainfluenza, parvovirus y Leptospira interrogans serovares Canicola, Icterohaemorrhagiae, Pomona y Grippotyphosa.;;;;
+$15.738,20;NOBIVAC KC X DOSIS;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro;108,3 UFC de Bordetel. bronchiseptica cepa B-C2 y 103,8 DICT50 del virus de la parainf. can cepa Cornell.;Vacuna tos de las perrereas intranasal;;;;
+$4.209,13;NOBIVAC LEPTO X DOSIS;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro;109 microorganismos inactivados de L. interrogans serovar canicola cepa Ca-12-000 y 109de L. interrogans serovar icterohaemorrhagiae cepa 820k. Expresado en unidades de potencia en h_msters, cada dosis contiene al menos 40 DP80 de cada serovar;Vacuna lepto;;;;
+$10.607,90;NOBIVAC PUPPI DP X DOSIS;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro;105,0 DICT50 del virus de moquillo canino cepa Onderstepoort y al menos 107,0 DICT50 de parvovirus canino cepa C154.;Vacuna.;;;;
+$8.293,48;NOBIVAC QUANTUM DA2PPVL;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro;Virus vivo modificados y bacterina. Moquillo canino, hepatitis/Adenovirus tipo 2 Parainfluenza, Parvovirus y Leptospira.;Vacuna sextuple con lepto canina.;;;;
+$4.389,14;NOBIVAC QUANTUM PV;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro;Vacuna a virus vivo modif. contra el Parvovirus Canino.;Vacuna.;;;;
+$7.657,02;NOBIVAC RABIES X DOSIS;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro,Gato,Hurones;Al menos 1 UI de virus de la rabia inactivado cepa Pasteur RIVM. El virus es producido en cultivo de células BHK 21 clon CT e inactivado con beta-propiolactona.;Vacuna Rabia. Antirrabica;;;;
+$8.978,09;NOBIVAC RL X DOSIS;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Perro;Virus inactivado de rabia y leptospirosis.;Vacuna rabia. Antirrabica;;;;
+$10.234,70;NOBIVAC TRICAT X DOSIS;INTERVET ARGENTINA CAD FRIO;BIOLOGICO;Gato;Al menos 4,6 log10 UFP de calicivirus felino, al menos 5,2 log10 UFP de virus de rinotraqueítis viral felina y al menos 4,3 log10 DICT50 de virus de la panleucopenia felina por dosis.;Vacuna Triple felina;;;;
+$7.793,73;PAUL - 6 (QUINTUPLE + CV);PAUL CAD. FRIO;BIOLOGICO;Perro;Virus vivos modificados de: Moquillo canino, Adenovirus tipo I y II, Parainfluenza, Parvo y Corona..;Vacuna preventiva de moquillo, hepatitis, tos de las perreras, parainfluenza, parvovirus y coronavirus.;;;;
+$4.160,85;PAUL ANTIRRABICA X DOSIS;PAUL CAD. FRIO;BIOLOGICO;Perro,Gato;Cada dosis contiene un mínimo de 1 UI.;Vacuna preventiva contra la rabia.;;;;
+$4.813,79;PAUL PARVO AT X DOSIS;PAUL CAD. FRIO;BIOLOGICO;Perro;Parvovirus vivo modificado.;Vacuna preventiva contra la parvovirosis.;;;;
+$24.673,00;PAULFERON A (USO ORAL) X 30 ML.;PAUL CAD. FRIO;BIOLOGICO;Perro,Gato;Interferón alfa 2b.;Virostático. Inmunomodulador.;;;;
+$8.092,46;PF COUGH-GUARD PLUS;PFIZER CAD. FRIO;BIOLOGICO;Perro;Antígeno de Bordetella bronchiseptica;Vacuna Tos de las Perreras Inyectable;;;;
+$3.739,19;PF DEFENSOR X DOSIS;PFIZER CAD. FRIO;BIOLOGICO;Perro,Gato;Virus rábico cepa París, cultivados en células de riñón de hamster lactante (BHK), inactivados con Beta propiolactona y adyuvada con hidróxido de aluminio.;Vacuna contra la Rabia. Antirrabica;;;;
+$4.576,90;PF ENDUR. DA2P+L;PFIZER CAD. FRIO;BIOLOGICO;Perro;Virus de moquillo, adenovirus, parainfluenza y leptospira caninos.;Vacuna preventiva del Distemper canino;;;;
+$9.917,53;PF FELOCELL 3 X DOSIS;PFIZER CAD. FRIO;BIOLOGICO;Gato;Virus vivos modificados de: parvo, rinotraqueítis, calcivirosis felinos.;Vacuna triple felina.;;;;
+$7.287,95;PF GIARDIA VAX X DOSIS;PFIZER CAD. FRIO;BIOLOGICO;Perro;Trofozoitos inactivados de Giardia lamblia.;Vacuna.;;;;
+$7.773,71;PF VANG PLUS 5 X DOSIS;PFIZER CAD. FRIO;BIOLOGICO;Perro;Virus de distemper, adenovirus, parainfluenza y parvo caninos.;Vacuna quintuple canina.;;;;
+$9.661,71;PF VANG PLUS 5CV X DOSIS;PFIZER CAD. FRIO;BIOLOGICO;Perro;Virus de distemper, adenovirus, parainfluenza, parvo y corona caninos.;Vacuna sextuple con corona virus canina;;;;
+$10.067,40;PF VANG PLUS 5L4 X DOSIS;PFIZER CAD. FRIO;BIOLOGICO;Perro;Virus de distemper, adenovirus, parainfluenza, parvo y leptospira caninos (4 serovares).;Vacuna sextuple con lepto canina.;;;;
+$11.204,70;PF VANG PLUS 5L4CV X DOSIS;PFIZER CAD. FRIO;BIOLOGICO;Perro;Virus de distemper, adenovirus, parainfluenza, parvo, corona y leptospira caninos (4 serovares).;Vacuna septuple con lepto y corona virus canina.;;;;
+$2.094,16;PF VANG PLUS CPV X DOSIS;PFIZER CAD. FRIO;BIOLOGICO;Perro;Virus de parvo canino.;Vacuna líquida para la prevención de Parvovirosis y Coronavirosis caninas;;;;
+$2.904,81;PF VANG PLUS CPVCV X DOSIS;PFIZER CAD. FRIO;BIOLOGICO;Perro;Virus de parvo y corona caninos.;Vacuna líquida para la prevención de Parvovirosis y Coronavirosis caninas.;;;;
+$2.185,29;PROVIDEAN BH-RAB;TECNOVAX S.A. CAD. DE FRIO;BIOLOGICO;Caninos y Felinos;Virus inactivado de rabia. Producida en células BHK. Virus purificados por infilración molecular.;Vacuna Rabia. Antirrabica;;;;
+$772,53;PROVIDEAN PRIMOTEC AT;TECNOVAX S.A. CAD. DE FRIO;BIOLOGICO;Caninos;Virus vivo de Alto Título de parvo.;Vacuna contra la parvovirosis.;;;;
+$5.514,19;PROVIDEAN VIRATEC 5;TECNOVAX S.A. CAD. DE FRIO;BIOLOGICO;Caninos;Virus vivo de Parvo, Distemper, Hepatitis, Enfermedad Respiratoria y Parainfluenza.;Vacuna Quintuple;;;;
+$6.246,20;PROVIDEAN VIRATEC 6 CV;TECNOVAX S.A. CAD. DE FRIO;BIOLOGICO;Caninos;Virus vivo de Parvo, Distemper, Hepatitis, Enfermedad Respiratoria y Parainfluenza. Virus inactivado de Corona.;Vacuna sextuple con coronavirus.;;;;
+$7.952,13;PROVIDEAN VIRATEC 10 CV 4L;TECNOVAX S.A. CAD. DE FRIO;BIOLOGICO;Caninos;Virus vivo de Parvo, Distemper, Hepatitis, Enfermedad Respiratoria y Parainfluenza. Virus inactivado de Corona y lepto (4 serovares);Vacuna Septuple con leptospirosis y coronavirus.;;;;
+$10.560,10;PIMOBENDAN 5 MG X 20 COMP;BROUWER;CARDIOLOGICO;Perro;Pimobendán 5;Inotropico positivo;CARDIOLOGICO;;;
+$15.486,00;PIMOBENDAN 10 MG X 20 COMP;BROUWER;CARDIOLOGICO;Perro;Pimobendán 10;Inotropico positivo;CARDIOLOGICO;;;
+$6.176,04;PRAGMA 2.5 MG X 20 COMP;BROUWER;CARDIOLOGICO;Perro;"Benazepril clorhidrato 2,5 mg
+ Espironolactona 10 mg
+ Excipientes c.s.p. 500 mg
+ Cada comprimido de 1000 mg contiene:
+ Benazepril clorhidrato 5 mg
+ Espironolactona 20 mg
+ Excipientes c.s.p. 1000 mg
+ Cada comprimido de 2000 mg contiene:
+ Benazepril clorhidrato 10 mg
+ Espironolactona 40 mg
+ Excipientes c.s.p. 2000 mg";Inhibidor de la Enzima Convertidora de Angiotensina I y antagonista de la aldosterona.;CARDIOLOGICO;;;
+$11.273,40;PRAGMA 5 MG X 20 COMP;BROUWER;CARDIOLOGICO;Perro;"Benazepril clorhidrato 2,5 mg
+ Espironolactona 10 mg
+ Excipientes c.s.p. 500 mg
+ Cada comprimido de 1000 mg contiene:
+ Benazepril clorhidrato 5 mg
+ Espironolactona 20 mg
+ Excipientes c.s.p. 1000 mg
+ Cada comprimido de 2000 mg contiene:
+ Benazepril clorhidrato 10 mg
+ Espironolactona 40 mg
+ Excipientes c.s.p. 2000 mg";Inhibidor de la Enzima Convertidora de Angiotensina I y antagonista de la aldosterona.;CARDIOLOGICO;;;
+$20.292,10;PRAGMA 10 MG X 20 COMP;BROUWER;CARDIOLOGICO;Perro;"Benazepril clorhidrato 2,5 mg
+ Espironolactona 10 mg
+ Excipientes c.s.p. 500 mg
+ Cada comprimido de 1000 mg contiene:
+ Benazepril clorhidrato 5 mg
+ Espironolactona 20 mg
+ Excipientes c.s.p. 1000 mg
+ Cada comprimido de 2000 mg contiene:
+ Benazepril clorhidrato 10 mg
+ Espironolactona 40 mg
+ Excipientes c.s.p. 2000 mg";Inhibidor de la Enzima Convertidora de Angiotensina I y antagonista de la aldosterona.;CARDIOLOGICO;;;
+$31.745,70;FORTEKOR - 5 MG. X 28 COMP.;ELANCO SRL;CARDIOLOGICO;Perro,Gato;Benazepryl.;Cardiotónico;CARDIOLOGICO;;;
+$7.250,00;CARDIAL B 2.5 MG. PALAT X 20 COMP.;HOLLIDAY;CARDIOLOGICO;Perro;Benazepril 2,5 mg., Espironolactona 10 mg.;Insuficiencia cardíaca en perros debido a insuficiencia valvular Cardiomiopatía dilatada. El Benazepril actúa como vasodilatador mixto.;CARDIOLOGICO;;;
+$13.183,00;CARDIAL B 5 MG. PALAT X 20 COMP.;HOLLIDAY;CARDIOLOGICO;Perro;Benazepril 5 mg., Espironolactona 20 mg.;Insuficiencia cardíaca en perros debido a insuficiencia valvular Cardiomiopatía dilatada. El Benazepril actúa como vasodilatador mixto.;CARDIOLOGICO;;;
+$23.727,00;CARDIAL B 10MG. PALAT X 20 COMP.;HOLLIDAY;CARDIOLOGICO;Perro;Benazepril 10 mg., Espironolactona 40 mg.;Insuficiencia cardíaca en perros debido a insuficiencia valvular Cardiomiopatía dilatada. El Benazepril actúa como vasodilatador mixto.;CARDIOLOGICO;;;
+$11.576,00;CARDIAL PALATABLE 5MG X 30 COMP;HOLLIDAY;CARDIOLOGICO;Perro;Enapril, Espironolactona.;Vasodilatador mixto. El Enalapril controla la presión arterial, y la Espironolactona contrarresta la accieon de la aldosterona.;CARDIOLOGICO;;;
+$7.567,00;DIURENE 40 MG. X 30 COMP. PALATABLE;HOLLIDAY;CARDIOLOGICO;Perro;Furosemida;Diurético de máxima potencia. Palatable.;CARDIOLOGICO;;;
+$6.006,00;PIMOCARD HOLL 1.25MG X 20 COMP(BLANCO);HOLLIDAY;CARDIOLOGICO;Perro;Pimobendan.;Tratamiento de animales con insficiencia cardíaca congestiva tipo C, y para aquellos que sufren cardiomipatías dilatadas.;CARDIOLOGICO;;;
+$36.681,00;PIMOCARD HOLL 2.5 MG X 100 CS HOSP.;HOLLIDAY;CARDIOLOGICO;Perro;Pimobendan;Cardiológico;CARDIOLOGICO;;;
+$7.591,00;PIMOCARD HOLL 2.5 MGX 20 COMP(BLANCO);HOLLIDAY;CARDIOLOGICO;Perro;Pimobendan.;Tratamiento de animales con insficiencia cardíaca congestiva tipo C, y para aquellos que sufren cardiomipatías dilatadas.;CARDIOLOGICO;;;
+$11.859,00;PRO AGE TONIPET X 21 COMP. HOLLYDAY;HOLLIDAY;CARDIOLOGICO;Perro,Gato;Taurina, vitaminas Coenzima, Gluconato de Mag.;Suplemento coadyuvante en el tratamiento de animales con cardiopatía o predispuestos a sufrirla.;CARDIOLOGICO;;;
+$14.066,00;SOLUBRON 20 X 30 COMP;HOLLIDAY;CARDIOLOGICO;Perro,Gato;Bromhexina 20 mg.;Mucolítico, espectorante.;CARDIOLOGICO;;;
+7171;TORACARD X 10 ML GOTAS (TORASEMIDA);HOLLIDAY;CARDIOLOGICO;Perro;Torasemida0.6 g.;Diurético de asa en solución oral.;CARDIOLOGICO;;;
+$31.698,00;CARDIOVIER 2.5MG X 100 COMP.(RAMIPRIL);J'ANVIER S.R.L.;CARDIOLOGICO;Perro,Gato;Ramipril. Vitamina E.;Cardiotónico.;CARDIOLOGICO;;;
+$6.567,00;CARDIOVIER 2.5MG X 20 COMP. (RAMIPRIL);J'ANVIER S.R.L.;CARDIOLOGICO;Perro,Gato;Ramipril. Vitamina E.;Cardiotónico.;CARDIOLOGICO;;;
+$7.278,00;CARDIOVIER E 10 KG. X 20 COMP.;J'ANVIER S.R.L.;CARDIOLOGICO;Perro,Gato;Ramipril 1.25 mg + Espironolactona 20 mg;Ctratamiento de la Insuficiencia Cardíaca Congestiva;CARDIOLOGICO;;;
+$33.804,00;CARDIOVIER E 10 KG. X 100 COMP.;J'ANVIER S.R.L.;CARDIOLOGICO;Perro,Gato;Ramipril 1.25 mg + Espironolactona 20 mg;Ctratamiento de la Insuficiencia Cardíaca Congestiva;CARDIOLOGICO;;;
+$8.163,00;CARDIOVIER E 20 KG. X 20 COMP.;J'ANVIER S.R.L.;CARDIOLOGICO;Perro,Gato;Ramipril 2.50 mg + Espironolactona 40 mg;Ctratamiento de la Insuficiencia Cardíaca Congestiva;CARDIOLOGICO;;;
+$37.887,00;CARDIOVIER E 20 KG. X 100 COMP.;J'ANVIER S.R.L.;CARDIOLOGICO;Perro,Gato;Ramipril 2.50 mg + Espironolactona 40 mg;Ctratamiento de la Insuficiencia Cardíaca Congestiva;CARDIOLOGICO;;;
+$5.762,00;PIMODEN JµNVIER 2.5 MG X 20 COMP.;J'ANVIER S.R.L.;CARDIOLOGICO;Perro;Pimobendan;Tratamiento sintomático de la insuficiencia cardíaca congestiva secundaria a una cardiomiopatía por dilatación o por una insuficiencia valvular.;CARDIOLOGICO;;;
+$33.152,00;ENALACTON JENNER 10 MG X 100 COMP;JENNER LAFARVET;CARDIOLOGICO;Perro,Gato;Enalapril-Espironolactona;Vasodilatador.;CARDIOLOGICO;;;
+$8.210,00;ENALACTON JENNER 10 MG X 20 COMP.;JENNER LAFARVET;CARDIOLOGICO;Perro,Gato;Enalapril-Espironolactona;Vasodilatador.;CARDIOLOGICO;;;
+$4.436,85;CARDIO 3 KUALCOS 5 KG X 20 CS (2 BL);KUALCOS;CARDIOLOGICO;Perro;Benazepril Clorhidrato 2,50 mg, Espironolactona 10,00 mg, Magnesio Gluconato 36,00 mg;Tratamiento de la insuficiencia cardíaca congestiva;CARDIOLOGICO;;;
+$8.108,33;CARDIO 3 KUALCOS 10 KG X 20 CS (2 BL);KUALCOS;CARDIOLOGICO;Perro;Benazepril Clorhidrato 2,50 mg, Espironolactona 10,00 mg, Magnesio Gluconato 36,00 mg;Tratamiento de la insuficiencia cardíaca congestiva;CARDIOLOGICO;;;
+$13.700,60;CARDIO 3 KUALCOS 20 KG X 20 CS (2 BL);KUALCOS;CARDIOLOGICO;Perro;Benazepril Clorhidrato 2,50 mg, Espironolactona 10,00 mg, Magnesio Gluconato 36,00 mg;Tratamiento de la insuficiencia cardíaca congestiva;CARDIOLOGICO;;;
+$21.143,60;CARDIO 3 KUALCOS 40 KG X 20 CS (2 BL);KUALCOS;CARDIOLOGICO;Perro;Benazepril Clorhidrato 2,50 mg, Espironolactona 10,00 mg, Magnesio Gluconato 36,00 mg;Tratamiento de la insuficiencia cardíaca congestiva;CARDIOLOGICO;;;
+$19.507,90;CARDIOBENDAN KUALCOS 2.5 MG HOSP X 100C;KUALCOS;CARDIOLOGICO;Perro;Pimobendan;Tratamiento de la insuficiencia cardíaca congestiva en perros derivada de una insuficiencia valvular (mitral o tricúspide) ó una cardiomiopatía dilatada;CARDIOLOGICO;;;
+$31.405,80;CARDIOBENDAN KUALCOS 5 MG HOSP X 100 C;KUALCOS;CARDIOLOGICO;Perro;Pimobendan;Tratamiento de la insuficiencia cardíaca congestiva en perros derivada de una insuficiencia valvular (mitral o tricúspide) ó una cardiomiopatía dilatada;CARDIOLOGICO;;;
+$43.070,80;CARDIOBENDAN KUALCOS 10 MG HOSP X 100 C;KUALCOS;CARDIOLOGICO;Perro;Pimobendan;Tratamiento de la insuficiencia cardíaca congestiva en perros derivada de una insuficiencia valvular (mitral o tricúspide) ó una cardiomiopatía dilatada;CARDIOLOGICO;;;
+$14.456,50;CARDIODARONA KUALCOS 200 MG X 20 CS;KUALCOS;CARDIOLOGICO;Perro;Cada comprimido de 130 mg de peso contiene: Amiodarona Clorhidrato 50,00 mg;Antiarrítmico, profiláctico de arritmias supraventriculares y ventriculares.;CARDIOLOGICO;;;
+$24.260,00;AMOX PLUS 100 MG. X 50 COMP;AFFORD S.A.;CLINICO;Perro,Gato;Amoxicilina trihidrato 100 mg y Clavulanato de potasio 25 mg;Antibiótico de amplio espectro;ANTIBIOTICO;;;
+$43.750,00;AMOX PLUS 250 MG. X 100 COMP;AFFORD S.A.;CLINICO;Perro,Gato;Amoxicilina trihidrato 250 mg y Clavulanato de potasio 62,5 mg.;Antibiótico de amplio espectro;ANTIBIOTICO;;;
+$36.530,00;AMOX PLUS 500 MG. X 50 COMP;AFFORD S.A.;CLINICO;Perro;Amoxicilina trihidrato 500 mg y Clavulanato de potasio 125 mg.;Antibiótico de amplio espectro;ANTIBIOTICO;;;
+$739,00;CEFAL 500 MG. X 8 COMP (BL);AFFORD S.A.;CLINICO;Perro,Gato;Cefalexina 500 mg.;Antibiótico;ANTIBIOTICO;;;
+$27.030,00;CEFAL 500 MG. X 80 COMP.;AFFORD S.A.;CLINICO;Perro,Gato;Cefalexina 500 mg.;Antibiótico;ANTIBIOTICO;;;
+$4.290,00;DERMIL CREMA POMO X 15 GR;AFFORD S.A.;CLINICO;Perro,Gato;"Betametasona 17 valerato: 0,10g.; Gentamicina sulfato: 0,10g.; Clotrimazole: 1g.; Vitamina A: 0,6g.; Lidocaína: 0,6g.; Clorhexidina digluconato (20%): 5g.; Excipientes c.s.p. 100g.";Antihistamínico - Antiinflamatorio;DERMICO;;;
+$6.620,00;DERMIL CREMA X 50 GRS. POTE;AFFORD S.A.;CLINICO;Perro,Gato;"Betametasona 17 valerato: 0,10 g. ; Gentamicina sulfato; 0,10 g. ; Clotrimazole: 1 g. ; Vitamina A palmitato x 1,7MUI 0,6 g. ; Lidocaína 0,6 g. ; excipientes: csp 100 g";Alergia, urticaria, dermatitis de origen alérgico, localizado, eczemas húmedos o secos, afecciones de origen alérgico y otras enfermedades de la piel que requieran tratamiento con corticoides. Como antiinflamatorio y reconstituyente de la piel;DERMICO;;;
+$4.563,33;DERMIL INY. X 10 ML.;AFFORD S.A.;CLINICO;Perro,Gato;Triamcinolona acetonida 0,6 g.;Antiinflamatorio-antialérgico.;ANTIINFLAMATORIO;;;
+$23.860,00;DERMIL X 100 COMP.;AFFORD S.A.;CLINICO;Perro,Gato;"Triamcinolona diacetato: 1,25 mg. Clorfeniramina maleato: 2 mg. Vitamina ""A"": 5000 U.I.";Antiinflamatorio-antihistamínico.;ANTIINFLAMATORIO;;;
+$68.520,00;DERMIL X 400 COMP.;AFFORD S.A.;CLINICO;Perro,Gato;"Triamcinolona diacetato: 1,25 mg. Clorfeniramina maleato: 2 mg. Vitamina ""A"": 5000 U.I.";Antiinflamatorio-antihistamínico.;ANTIINFLAMATORIO;;;
+$10.060,00;DEXA 2000 SHOCK X 25 ML AFFORD;AFFORD S.A.;CLINICO;Perro,Gato,Equino,bovino,Porcino,Ovino,Caprino;Dexametasona 21 fosfato disódico: 2 g.;Antiinflamatorio glucocorticoide de rápida acción.;ANTIINFLAMATORIO;;;
+$6.300,00;DEXA 400 INY. X 50 ML;AFFORD S.A.;CLINICO;Perro,Gato,Equino,bovino,Porcino,Ovino,Caprino;"Dexametasona 21 fosfato disódico: 0,4 g.; Excipientes c.s.p. 100ml.";Antiinflamatorio Glucocorticoide;ANTIINFLAMATORIO;;;
+$39.740,00;DOLOPROFEN X 60 COMP.;AFFORD S.A.;CLINICO;Perro;Carprofeno 100 mg., Excipientes csp 1 comprimido.;Antiinflamatorio;ANTIINFLAMATORIO;;;
+$6.076,61;DEXAFLEX SHOCK INY. X 10 ML.;BIO AMER;CLINICO;;;Antiinflamatorio;ANTIINFLAMATORIO;;;
+9528,33;VIAZEPAM 2 AMP. X 10 ML.;BIO AMER;CLINICO;;Diazepam 5 mg/ml.;Anesteisico;ANESTESICO;;;
+$50.343,00;ESTREPTOCARBOCAFTIAZOL X 1 LT;BIOGENESIS BAGO S.A.;CLINICO;;;;;;;
+$22.865,20;OSURNIA X 1 PIP X 1ML;BIOGENESIS BAGO S.A.CAD FRIO;CLINICO;Perro;;;OTICO;;;
+$7.619,51;AMINO-LITE BOEHRINGER X 250 ML.;BOEHRINGER;CLINICO;Bovinos, Ovinos, Porcinos, Caninos y FelinosEquinos;Dextrosa al 5 % como fuente de energía. Complejo Vitamina B.;Solución electrolítica.;;;;
+$1.341,52;MULTIVIT BOEHRINGER X 500 ML.;BOEHRINGER;CLINICO;Caninos, felinos, equinos, porcinos;;;VITAMINICO;;;
+$47.512,00;PREVICOX Q 227 MG X 30 COMP.;BOEHRINGER;CLINICO;Caninos;Firocoxib;Antiinflamatorio no esteroideo (AINE) selectivo COX-2;ANTIINFLAMATORIO;;;
+$21.832,00;PREVICOX Q 57 MG X 30 COMP.;BOEHRINGER;CLINICO;Caninos;Firocoxib;Antiinflamatorio no esteroideo (AINE) selectivo COX-2;ANTIINFLAMATORIO;;;
+1202,53;VOREN SUSP. BOEHRINGER X 50 ML.;BOEHRINGER;CLINICO;"Bovino (terneros y vacas).
+ Porcino.
+ Equino.
+ Perros.
+ Gatos.";;;;;;
+$17.327,60;ACEDERM SPRAY X 20 ML.;BROUWER;CLINICO;Perro;Hidrocortisona aceponato.;Corticiode. Calma el prurito.;DERMICO;;;
+$19.408,90;ANFOTROPINA INY X 100 ML.;BROUWER;CLINICO;Equino;Hexametilentetramina 40.00 g, Ácido canfórico 2.00 g;Antiséptico general de acción sistémica. Bacteriostático, bactericida, antiséptico y antiflogístico;DIGESTIVO;;;
+$10.181,70;DERMOMAX BROUWER X 40 GRS.;BROUWER;CLINICO;Perro,Gato;"Gentamicina, Clotrimazol, Betametasona-17-valerato,
+ Lidocaína,Vitamina A Palmitato.";Crema dérmica, antibiótica, Antimicótica, Antiinflamatoria, Epitelizante, Anestésica.;DERMICO;;;
+$9.227,46;DEXAFLOX COLIRIO GOT X 5 ML.;BROUWER;CLINICO;Perro,Gato,Equinos;Ofloxacina 0,6%. Dexametasona Fosfato 0,1%.;Colirio antibiótico con corticoide.;OFTALMOLOGICO;;;
+$13.646,40;DIAZEPET 0,5 % X 10 ML.;BROUWER;CLINICO;;Diazepan 5 mg / ml;Tranquilizante y anticonvulsivante.;ANESTESICO;;;
+$1.626,21;DOLOALIVIO X 15 COMPRIMIDOS;BROUWER;CLINICO;;Etodolac 150 mg / comp;Antiinflamatorio-analgésico.;;;;
+$26.220,60;DRIPTOL 100 MG X 20 COMP.;BROUWER;CLINICO;Perro;Carprofeno 100mg;Analgésico, antiinflamatorio, antipirético;ANTIINFLAMATORIO;;;
+$11.300,30;DRIPTOL 25 MG X 20 COMP.;BROUWER;CLINICO;Perro;Carprofeno 25mg;Analgésico, antiinflamatorio, antipirético;ANTIINFLAMATORIO;;;
+$25.252,90;DYNAMIDE GERONTOLOGICO X 30 CS;BROUWER;CLINICO;Perro,Gato;Ginseng, Glucosamina, Condroitin Sulfato, Vitaminas y Minerales.;Gerontológico para caninos y felinos. Estimulante y restaurador del dinamismo y la vitalidad, antioxidante, protector del sistema articular .;GERIATRICO;;;
+$5.116,24;ENROXINA 50 MG. X 10 COMP.;BROUWER;CLINICO;Perro,Gato;Enrofloxacina 50 mg / comp;Quimioterápico de amplio espectro.;ANTIBIOTICO;;;
+$10.347,00;ENROXINA PLUS 150 MG. X 10 COMP.;BROUWER;CLINICO;Perro,Gato;Enrofloxacina 150 mg / comp;Quimioterápico de amplio espectro.;ANTIBIOTICO;;;
+$47.367,60;EUTHANYLE INY. X 15 ML;BROUWER;CLINICO;Perro,Gato;Pentobarbital sódico 40 %. Difenilhidantoína sód. 5 %;Eutanásico.;ANESTESICO;;;
+$14.081,00;FENOBARBITAL P-100 X 30 C PALAT.;BROUWER;CLINICO;Perro,Gato;Fenobarbital 100 mg / comp;Anticonvulsivante;ANESTESICO;;;
+$7.109,40;FENOBARBITAL P-G 40 MG. X 30 COMP.;BROUWER;CLINICO;Perro,Gato;Fenobarbital 40 mg / comp;Anticonvulsivante;ANESTESICO;;;
+$50.442,00;FORT-E-PEN INY. X 100 ML.;BROUWER;CLINICO;;Bencilpenicilina benzatínica 10 g. Bencilpenicilina proc. 10 g. Dihidroestreptomicina sulf. 16400000 UI.;Antibiótico de amplio espectro.;ANTIBIOTICO;;;
+$10.655,90;HIALURINA LAGRIMAS GOT X 10 ML.;BROUWER;CLINICO;Perro,Gato,Equinos;Hialuronato de Sodio 0,3%;Lágrimas artificiales.;OFTALMOLOGICO;;;
+$39.874,80;KETAFINE X 50 ML (PRODUCTO TRAZADO);BROUWER;CLINICO;;Ketamina (como clorhidrato) 50 mg /ml;Anestésico;ANESTESICO;;;
+$9.077,45;KIL AG CURAB. PLATA SPRAY X 440 ML;BROUWER;CLINICO;Perro,Equino,Bovinos,Porcinos,Ovinos,Caprinos;Clorpirifós 2 %. Cipermetrina 0,4 %. Sulfadiazina de plata 0,1 % Aluminio micronizado 5 %.;Cicatrizante y antimiásico.;CURABICHERA;;;
+$6.298,40;LAXAVET POMO X 40 GR;BROUWER;CLINICO;Perro,Gato;Extracto de malta 47 g. Aceite mineral denso 44 g.;Laxante;DIGESTIVO;;;
+$24.084,00;METHIOVERTAN INY X 100 ML.;BROUWER;CLINICO;Perro,Bovino,Equino;Sorbitol 21,0 g, Metionina 1,5 g, Acetil metionina 4,5 g;Medicamento para el aparato digestivo / hepatoprotector/ Intoxicaciones endógenas o exógenas;;;;
+$16.424,80;NEO DIMETROGIN X 6 COMP.;BROUWER;CLINICO;Perro,Gato;Metronidazol 250 mg. Azitromicina 100 mg / comp;Combinacion antibiotica de amplio espectro;ANTIBIOTICO;;;
+$17.411,60;NEO VITAPEL X 30 COMP.;BROUWER;CLINICO;Perro,Gato;Buspirona 40 mg/comp;Suplemento vitamínico para la piel y el pelo.;VITAMINICO;;;
+$24.168,30;NEUROALIVIO X 30 COMP.;BROUWER;CLINICO;Perro;Ofloxacina 0,6%. Hialuronato de Sodio 0,3%. Condroitín Sulfato 20%;Modificador de los trastornos de conducta.;ANESTESICO;;;
+$12.537,60;OCUFLOX COLIRIO GOTAS X 5 ML.;BROUWER;CLINICO;Perro,Gato,Equino;Enrofloxacina 0,50 g., Clotrimazol 1,00 g., Ivermectina 0,03 g., Betametasona (como valerato);Colirio antibiótico cicatrizante.;OFTALMOLOGICO;;;
+$8.457,41;OPTER GOTAS OTICAS X 25 ML.;BROUWER;CLINICO;Perro,Gato;Spinosad.;Potente acción antimicótica, amplio espectro de acción, potente ascaricida, corta el prurito.;OTICO;;;
+$6.621,00;ACEDAN GOTAS X 10 ML;HOLLIDAY;CLINICO;Perro,Gato;Acepromazina maleato 10 mg/ml.;Tranquilizante neuroléptico.;ANESTESICO;;;
+$17.306,00;ACEDAN INYECTABLE X 50 ML;HOLLIDAY;CLINICO;Perro,Gato;Acepromazina maleato 10 mg/ml.;Tranquilizante neuroléptico.;ANESTESICO;;;
+$10.223,00;APETIL X 10 ML;HOLLIDAY;CLINICO;Perro,Gato;Stanozolol: 0,4 g. Ciproheptadina clorhidrato: 0,2 g. DL-Carnitina clorhidrato: 7 g. vehículo c.s.p. 100 ml.;Anabólico - orexígeno - regulador del balance energético.;VITAMINICO;;;
+$14.053,00;ATRIBEN INYECTABLE X 20 ML;HOLLIDAY;CLINICO;Perro,Gato;Triamcinolona 6 mg. Vehículo c.s.p. 1 ml.;Antiinflamatorio glucocorticoide de depósito.;ANTIINFLAMATORIO;;;
+$89.708,00;BUTORMIN INY. X 10 ML;HOLLIDAY;CLINICO;Perro,Gato;Butorfanol 10 mg/ml;Analgésico opioide.;ANESTESICO;;;
+$7.379,00;CEFALEXINA 500 MG. HOLL. X 10 COMP.(BLI);HOLLIDAY;CLINICO;Perro,Gato;Cefalexina Monohidrato: 500 mg;Antibiótico, bactericida de amplio espectro.;ANTIBIOTICO;;;
+$221.370,00;CEFALEXINA 500 MG. HOLL. X 300 COMP.;HOLLIDAY;CLINICO;Perro,Gato;Cefalexina Monohidrato: 500 mg;Antibiótico, bactericida de amplio espectro.;ANTIBIOTICO;;;
+$1.703,30;CEFALEXINA 500 MG. HOLL. X 50 COMP;HOLLIDAY;CLINICO;Perro,Gato;Cefalexina Monohidrato: 500 mg;Antibiótico, bactericida de amplio espectro.;ANTIBIOTICO;;;
+$18.613,00;CICLOSPORINA 1 % UNG. X 3,5 GR.;HOLLIDAY;CLINICO;Perro;Ciclosporina A (USP)1 g. Excipientes c.s.p. 100g.;Inmunomodulador, lacrimomimético, antiinflamatorio.;OFTALMOLOGICO;;;
+$9.079,00;CLORALEN X 5 ML;HOLLIDAY;CLINICO;Aves;Palmitato de Cloranfenicol: 6,6 g. Vitamina B1: 150 mg. Vitamina B2: 2 mg. Vitamina B6: 100 mg. Nicotinamida: 150 mg. Pantotenato de calcio: 20 mg. V.c.s.p. 100 ml.;Antibiótico vitaminado para pájaros.;VITAMINICO;;;
+$6.113,00;CLORHEX GOTAS OTICAS X 15 ML;HOLLIDAY;CLINICO;Perro,Gato;Clorhexidina digluconato 0,5 g. Veh. c.s.p. 100 ml.;Sol. ótica antiséptica. Antisép. fungicida ceruminolítico.;OTICO;;;
+$22.417,00;CLORHEXIDINA X 1 LITRO;HOLLIDAY;CLINICO;Perro,Gato;Clorhexidina digluconato 0,5 g. Veh. o c.s.p. 100 ml.;Antiséptico, bactericida de uso tópico.;ANTISEPTICO;;;
+$6.816,00;COLIRAMA VIRAL COLIRIO X 10 ML.;HOLLIDAY;CLINICO;Perro,Gato;Idoxuridina, Fenazona, cloruro de Benzalconio, clorhidrato de nafazolina, con Hidroxipropilmetilcelulosa.;Antiviral oftálmico, bactericida, AINE, descongestivo.;OFTALMOLOGICO;;;
+$7.230,00;DOZILAM (MIDAZOLAM 5 MG) X 10 ML.;HOLLIDAY;CLINICO;Perro,Gato;Midazolam 5 mg/ml.;Benzodiacepina de acción corta que produce sedación/hipnosis, ansiólisis, relajación muscular y tiene acción anticonvulsivante.;ANESTESICO;;;
+$7.209,00;ENZIMAX HOLLIDAY X 20 COMP.;HOLLIDAY;CLINICO;Perro,Gato;Bromelina 32 mg (Equivalente a 80 unidades FIP, Papaina 1,6 mg (Equivalente a 48000 unidades USP), Betaina HCl 5 mg.;Biomodulador;ANTIINFLAMATORIO;;;
+$5.600,00;EPITELIZANTE OCULAR UNG. X 3,5 GR.;HOLLIDAY;CLINICO;Perro,Gato;Vitamina A palmitato: 1 g - Vitamina E acetato: 0,1 g - Caseina hidrolizada: 2,5 g.;Ungüento oftálmico estéril.;OFTALMOLOGICO;;;
+$8.789,00;FERROGLOBIN JENNER X 90 CC;JENNER LAFARVET;CLINICO;Perro;Sulfato Ferroso- Acido Fólico-Cianocobalamina.;Jarabe antianémico- hematínico;VITAMINICO;;;
+$4.171,00;KETOCONAZOL JENNER 200MG X 10 COMP.;JENNER LAFARVET;CLINICO;Perro,Gato;Ketoconazol 100mg. y 200mg. Respectivamente;Antimicótica;ANTIBIOTICO;;;
+$34.575,00;KETOCONAZOL JENNER 200MG X 100 COMP.;JENNER LAFARVET;CLINICO;Perro,Gato;Ketoconazol 100mg. y 200mg. Respectivamente;Antimicótica;ANTIBIOTICO;;;
+$3.417,00;MELOXICAM JENNER 2MG X 10 COMP;JENNER LAFARVET;CLINICO;Perro,Gato;Meloxicam;Analgésico-Antiinflamatorio no esteroideo.;ANTIINFLAMATORIO;;;
+$26.736,00;MELOXICAM JENNER 2MG X 100 COMP;JENNER LAFARVET;CLINICO;Perro,Gato;Meloxicam;Analgésico-Antiinflamatorio no esteroideo.;ANTIINFLAMATORIO;;;
+$4.486,00;MELOXICAM JENNER 4MG X 10 COMP;JENNER LAFARVET;CLINICO;Perro,Gato;Meloxicam;Analgésico-Antiinflamatorio no esteroideo.;ANTIINFLAMATORIO;;;
+$33.368,00;MELOXICAM JENNER 4MG X 100 COMP;JENNER LAFARVET;CLINICO;Perro,Gato;Meloxicam;Analgésico-Antiinflamatorio no esteroideo.;ANTIINFLAMATORIO;;;
+$4.595,03;ATROPINA SULFATO 1% INY. X 10 ML;JOHN MARTIN;CLINICO;Perro,Gato;Atropina sulfato 10 mg.;Anticolinérgico, antiespasmódico.;;;;
+$14.268,40;ATROPINA SULFATO INY X 50 ML;JOHN MARTIN;CLINICO;Perro,Gato;Atropina sulfato 10 mg.;Anticolinérgico, antiespasmódico.;;;;
+$4.134,07;CALCIO JARABE JM X 100 ML;JOHN MARTIN;CLINICO;;Gluconato de Calcio 2500 mg. Cloruro de Calcio 1650 mg. Fluoruro de Sodio 4 mg. Cloruro de Magnesio 525 mg. L-Lisina monoclorhidrato 1000 mg. Vit. A 53300 UI.;Calcificante vitamínico.;VITAMINICO;;;
+$14.403,00;CEPHILEXINE 500 MG X 50 COMP(CEFALEXINA);JOHN MARTIN;CLINICO;Perro,Gato;Cefalexina;Antibiótico. Comprimidos ranurados.;ANTIBIOTICO;;;
+$4.903,34;COMPLEJO VITAM. J. MARTIN X 100 ML;JOHN MARTIN;CLINICO;Perro,Gato;Vit.A, grupo B, C, D, E, K.;Polivitamínico.;VITAMINICO;;;
+6774,73;TRAMADOL 100 MG GOT. X 10 ML;JOHN MARTIN;CLINICO;Perro,Gato;Tramadol clorhidrato 100 mg.;Analgésico.;ANTIINFLAMATORIO;;;
+14992,5;TRAMADOL INY. X 50 ML.;JOHN MARTIN;CLINICO;Perro,Gato;Tramadol clorhidrato 50 mg.;Analgésico.;ANTIINFLAMATORIO;;;
+6059,45;VITAMINA K1 X 10 ML. INY;JOHN MARTIN;CLINICO;Perro,Gato,Equino,Ovino,Porcino,Bovino;Vitamina K1 (Fitomenadiona) 10 mg.;Coagulante.;;;;
+$12.668,70;.APLONAL INY. 5% X 30 ML. (DISC);KONIG S.A.;CLINICO;Perro;Flunixin base (como meglumina) 50 mg.;Analgésico, antipirético, antiendotóxico y antiinflamatorio no esteroide;ANTIINFLAMATORIO;;;
+$5.086,76;APLONAL 20 MG X 12 COMP;KONIG S.A.;CLINICO;Perro;Flunixin base (como meglumina) 20 mg.;Analgésico, antipirético, antiendotóxico y antiinflamatorio no esteroide;ANTIINFLAMATORIO;;;
+$5.419,68;APLONAL INY. 1% X 12 ML.;KONIG S.A.;CLINICO;Perro;Flunixin base (como meglumina) 10 mg.;Analgésico, antipirético, antiendotóxico y antiinflamatorio no esteroide;ANTIINFLAMATORIO;;;
+$3.524,07;AURIX CLEANSER X 30 ML.;KONIG S.A.;CLINICO;Perro,Gato,Equino;"Glicerol 3 g; Ácido Acético Glacial 2 g; Ácido Bórico 2 g; sal de aluminio de Alantoína 1 g;";Protector y limpiador de oídos que posee acción antiséptica, cerumenolítica, astringente, queratoplástica y desodorizante;OTICO;;;
+$6.852,35;AURIX CLEANSER X 120 ML.;KONIG S.A.;CLINICO;Perro,Gato,Equino;"Glicerol 3 g; Ácido Acético Glacial 2 g; Ácido Bórico 2 g; sal de aluminio de Alantoína 1 g;";Protector y limpiador de oídos que posee acción antiséptica, cerumenolítica, astringente, queratoplástica y desodorizante;OTICO;;;
+$6.983,76;AURIX MAXIMUM X 30 ML.;KONIG S.A.;CLINICO;Perro,Gato;"Sulfadiazina argéntica, 1 g; levoflaxacina base, 0,5 g; propionato de clobetasol 0,05 g; ivermectina 0, 01 g;";Suspensión otológica para tratamientos terapéuticos de otitis externa, media o interna agudas;OTICO;;;
+$4.576,98;AURIX THERAPY X 25 ML;KONIG S.A.;CLINICO;Perro,Gato;"Tiabendazol 4 g; neomicina base (como sulfato de neomicina) 0.288 g; acetonida de triamcinolona 0,10 g";Solución otodérmica eficaz para tratamientos de otitis externa de origen bacteriano, micótico y/o parasitario;OTICO;;;
+$22.683,00;B.T.K.;KONIG S.A.;CLINICO;Perro,Gato,Bovino,Equino,Cordeor,Porcinos;"Oxitetraciclina (como clorhidrato) 5,00 gramos; Sulfadiazina de plata 0,85 gramos; acetato de hidrocortisona 0,29 g";Bactericida, fungicida y viricida de acción total. Antiinflamatorio.;ANTIBIOTICO;;;
+$7.446,37;BACTROPROFEN X 20 COMP.;KONIG S.A.;CLINICO;Perro,Gato;Tetraciclina clorhidrato 90 mg. Cloranfenicol 90 mg. Prednisolona base 2 mg.;Antipirético, antiinflamatorio esteroide.;ANTIBIOTICO;;;
+$13.709,80;OTIFLEX C X 25 CC.;LABYES S.A.;CLINICO;Caninos y Felinos;Ciprofloxacina base 0,80 g. Ketoconazol 2,00 g.Prednisolona 0,25 g.;Tratamiento de las otitis externas.;OTICO;;;
+$15.200,70;OTIFLEX LIMPIADOR X 100 CC.;LABYES S.A.;CLINICO;Caninos y Felinos;Dimetilsulfóxido 5,00 ml, ácido salicílico 2,00 g,ácido bórico 2,50 g, Bórax 0,40 g, Laurilsulfato de sodio 0,08 g.;Higiene del oído.;OTICO;;;
+$9.048,57;OTIFLEX LIMPIADOR X 25 ML.;LABYES S.A.;CLINICO;Caninos y Felinos;Dimetilsulfóxido 5,00 ml, ácido salicílico 2,00 g,ácido bórico 2,50 g, Bórax 0,40 g, Laurilsulfato de sodio 0,08 g.;Higiene del oído.;OTICO;;;
+$10.536,10;TAU COLIRIO C/ESTER. X 10 ML;LABYES S.A.;CLINICO;Caninos y Felinos;Cloranfenicol 1 g, Hidrocortisona 0,5 g.;Colirio antibiótico, antiinflamatorio.;OFTALMOLOGICO;;;
+$9.490,42;TAU COLIRIO S/ESTER. X 10 ML;LABYES S.A.;CLINICO;Caninos y Felinos;Cloranfenicol 1 g.;Colirio antibiótico.;OFTALMOLOGICO;;;
+$15.869,20;TEARS X 8 ML;LABYES S.A.;CLINICO;Caninos y Felinos;Condroitín sulfato _A_ 20,0 g, Cloruro de sodio 0,9 g.;Sustituto natural de las lágrimas, cicatrizante, antiinflamatorio.;OFTALMOLOGICO;;;
+15208;TOBRAMAX X 5 ML.;LABYES S.A.;CLINICO;Caninos y Felinos;Tobramicina 0,3 g, Condroitin sulfato _A_ 10,0 g, Cloruro de benzalconio 0,01 g.;Colirio antibiótico, antiinflamatorio.;OFTALMOLOGICO;;;
+19666,3;TRIHEPAT JARABE X 100 ML;LABYES S.A.;CLINICO;Caninos y Felinos;Silimarina 0,6 g, Colina 8 g , Metionina 8 g;Protector hepático.;DIGESTIVO;;;
+$4.166,00;AMOXICILINA LAMAR 100 MG X 10 COMP;LAMAR;CLINICO;Perro,Gato;Amoxicilina base 100 mg.;Antibiótico beta lactámico de amplio espectro.;ANTIBIOTICO;;;
+$21.044,00;AMOXICILINA LAMAR 100 MG X 100 COMP;LAMAR;CLINICO;Perro,Gato;Amoxicilina base 100 mg.;Antibiótico beta lactámico de amplio espectro.;ANTIBIOTICO;;;
+$12.510,20;PAULHEPAT JARABE X 100 ML;PAUL;CLINICO;Perro,Gato;Colina, Metionina, Inositos, Vit.B12.;Hepatoprotector.;DIGESTIVO;;;
+$8.257,40;PRIMEVIT 15 JARABE X 100 ML;PAUL;CLINICO;Perro,Gato;Acido fóico y pool de vitaminas.;Vitamínico. Lipotrópico. Reconstituyente. Desintoxicante. Hepatonormalizador.;VITAMINICO;;;
+$38.463,40;TACROLIMUS X 10 ML;PAUL;CLINICO;Perro,Gato;"Tacrolimus monohidrato 3.07
+ mg";Solución oftálmica;OFTALMOLOGICO;;;
+$11.280,10;TOBRA VET D X 5 ML;PAUL;CLINICO;Perro,Gato;"Tobramicina base 0.300g
+ Dexametasona base 0.100 g
+ Hialuronato de sodio 0.200 g";"Antibacteriano, antiinflamatorio,
+ cicatrizante";OFTALMOLOGICO;;;
+$10.789,70;TOBRA VET X 10 ML;PAUL;CLINICO;Perro,Gato;"Tobramicina base 0.300 g
+ Hialuronato de sodio 0.200 g";"Antibiótico, cicatrizante para el
+ tratamiento tópico de infecciones
+ oculares bacterianas";OFTALMOLOGICO;;;
+$15.362,40;APOQUEL 3.6 MG X 20 COMP.;PF- ZOETIS;CLINICO;Perro;Oclacitinib;Tratamiento del prurito relacionado con dermatitis alérgica en perros y manifestaciones clínicas de la dermatitis atópica en perros.;DERMICO;;;
+$21.026,50;APOQUEL 5.4 MG X 20 COMP.;PF- ZOETIS;CLINICO;Perro;Oclacitinib;Tratamiento del prurito relacionado con dermatitis alérgica en perros y manifestaciones clínicas de la dermatitis atópica en perros.;DERMICO;;;
+$30.738,30;APOQUEL 16 MG X 20 COMP.;PF- ZOETIS;CLINICO;Perro;Oclacitinib;Tratamiento del prurito relacionado con dermatitis alérgica en perros y manifestaciones clínicas de la dermatitis atópica en perros.;DERMICO;;;
+$47.376,20;CERENIA (ANTIEMETICO) INY. X 20 ML.;PF- ZOETIS;CLINICO;Perro;Maropitant citrato monohidrato.;Antiemético en solución inyectable.;;;;
+$51.417,60;CLAMOXYL L.A. INY. X 100 ML;PF- ZOETIS;CLINICO;Perro,Gato;Amoxicilina.;Antibiótico de larga acción.;ANTIBIOTICO;;;
+$30.090,90;CLAVAMOX 250 MG X 50 TABS;PF- ZOETIS;CLINICO;Perro;Amoxicilina, Acido Clavulánico.;Antibiótico de amplio espectro.;ANTIBIOTICO;;;9.500;NOBIVAC DHPPi;MSD;BIOLOGICO;Perro;Vacuna DHPPi;Promo Acumular Escalas 70/120;120;Mochila MSD;https://clientes.dfvsrl.com.ar/producto-detail/270216;
+8.200;NOBIVAC L4;MSD;BIOLOGICO;Perro;Vacuna L4;Promo Acumular Escalas 70/120;120;Vaso T√©rmico;https://clientes.dfvsrl.com.ar/producto-detail/270217;
+11.000;NOBIVAC KC;MSD;BIOLOGICO;Perro;Vacuna KC;Promo Acumular Escalas 70/120;120;Gorra MSD;https://clientes.dfvsrl.com.ar/producto-detail/270218;
+8.800;NOBIVAC PUPPY DP;MSD;BIOLOGICO;Perro;Vacuna Puppy DP;Promo Acumular Escalas 70/120;120;Porta Vacuna;https://clientes.dfvsrl.com.ar/producto-detail/270219;
+9.200;VANGUARD PLUS 5;ZOETIS;BIOLOGICO;Perro;Vacuna V5;Promo Acumular Escalas 70/120;120;Mochila Zoetis;https://clientes.dfvsrl.com.ar/producto-detail/270220;
+10.100;VANGUARD PLUS 5/L;ZOETIS;BIOLOGICO;Perro;Vacuna V5L;Promo Acumular Escalas 70/120;120;Vaso Zoetis;https://clientes.dfvsrl.com.ar/producto-detail/270221;
+8.500;VANGUARD PLUS CPV/CV;ZOETIS;BIOLOGICO;Perro;Vacuna CPV/CV;Promo Acumular Escalas 70/120;120;Gorra Zoetis;https://clientes.dfvsrl.com.ar/producto-detail/270222;
+12.500;BRONCHICINE CA;ZOETIS;BIOLOGICO;Perro;Vacuna Bronchicine;Promo Acumular Escalas 70/120;120;Porta Vacuna;https://clientes.dfvsrl.com.ar/producto-detail/270223;
+15.000;ARTROSAN CANINOS;RICHMOND;ANTIARTROSICO;Perro;Glucosamina Condroitin;Promo Verde Rotaci√≥n;30;Kit Richmond;https://clientes.dfvsrl.com.ar/producto-detail/270224;
+12.500;OSTEOCART;HOLLIDAY;ANTIARTROSICO;Perro;Glucosamina Condroitin;Promo Acumular Escalas 50/100;100;Balanza Digital;https://clientes.dfvsrl.com.ar/producto-detail/270225;
+18.900;GERIOOX;HOLLIDAY;ANTIARTROSICO;Perro;Acidos grasos, Vitaminas;Promo Acumular Escala 60;60;Cucha Premium;https://clientes.dfvsrl.com.ar/producto-detail/270226;
+9.800;FLEXITRIL;CEVASA;ANTIARTROSICO;Perro;Glucosamina Condroitin;Promo Verde Artrosis;30;Comedero Acero;https://clientes.dfvsrl.com.ar/producto-detail/270227;
+8.500;CARDIAL 5MG X 30 COMP;HOLLIDAY;CARDIOLOGICO;Perro,Gato;Enalapril, Espironolactona;Promo Verde Coraz√≥n;20;Porta Pastas;https://clientes.dfvsrl.com.ar/producto-detail/270228;
+12.300;CARDIAL 10MG X 30 COMP;HOLLIDAY;CARDIOLOGICO;Perro;Enalapril, Espironolactona;Promo Acumular Escala 40;40;Vaso T√©rmico;https://clientes.dfvsrl.com.ar/producto-detail/270229;
+10.200;CARDIVAS;RICHMOND;CARDIOLOGICO;Perro;Carvedilol;Promo Verde Cardiolog√≠a;20;Kit Richmond;https://clientes.dfvsrl.com.ar/producto-detail/270230;
+7.600;VASAL;MAYORS;CARDIOLOGICO;Perro,Gato;Enalapril;Promo Acumular Escala 50;50;Toalla Microfibra;https://clientes.dfvsrl.com.ar/producto-detail/270231;
+35.000;VETMEDIN 5MG;BOEHRINGER;CARDIOLOGICO;Perro;Pimobendan;Promo Verde Premium;10;Mochila BI;https://clientes.dfvsrl.com.ar/producto-detail/270232;
